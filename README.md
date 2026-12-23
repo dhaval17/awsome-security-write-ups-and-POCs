@@ -82,39 +82,64 @@ The full list of blogs, writeups and POCs, grouped by category. Use the table of
 14. [Stored XSS at exchange.onavo.com](https://blog.dr4cun0.com/posts/stored-xss-at-exchange-onavo-com/) - [Dhaval](https://twitter.com/17haval)
 15. [Airbnb – When Bypassing JSON Encoding, XSS Filter, WAF](https://buer.haus/2017/03/08/airbnb-when-bypassing-json-encoding-xss-filter-waf-csp-and-auditor-turns-into-eight-vulnerabilities/) - [Brett Buerhaus](https://twitter.com/bbuerhaus)
 16. [How I found a $5,000 Google Maps XSS](https://medium.com/@marin_m/how-i-found-a-5-000-google-maps-xss-by-fiddling-with-protobuf-963ee0d9caff) - Marin Moulinier
+17. [Exploring the DOMPurify library: Bypasses and Fixes](https://mizu.re/post/exploring-the-dompurify-library-bypasses-and-fixes) - Mizu
+18. [Mutation XSS via namespace confusion - DOMPurify < 2.0.17 bypass](https://securitum.com/mutation-xss-via-mathml-mutation-dompurify-2-0-17-bypass.html) - [Michał Bentkowski](https://twitter.com/SecurityMB)
+19. [CVE-2024-4367 - Arbitrary JavaScript execution in PDF.js](https://codeanlabs.com/2024/05/cve-2024-4367-arbitrary-js-execution-in-pdf-js/) - Thomas Rinsma
+20. [XSS at Blogger](https://blog.dr4cun0.com/blog/xss_at_blogger/) - [Dhaval](https://twitter.com/17haval)
 
 ###### Cross Origin Resource Sharing Exploitation
 
 1. [Think Outside the Scope: Advanced CORS Exploitation Techniques](https://medium.com/@sandh0t/think-outside-the-scope-advanced-cors-exploitation-techniques-dad019c68397) - Sandh0t
+2. [Exploiting CORS misconfigurations for Bitcoins and bounties](https://portswigger.net/research/exploiting-cors-misconfigurations-for-bitcoins-and-bounties) - [James Kettle](https://twitter.com/albinowax)
+3. [CORS: A complete guide to exploiting advanced CORS misconfiguration vulnerabilities](https://www.intigriti.com/researchers/blog/hacking-tools/exploiting-cors-misconfiguration-vulnerabilities) - blackbird-eu
+4. [CORS Misconfiguration to Account Takeover](https://maajix.github.io/posts/cors-to-ato) - maajix
 
 ###### Cross Site Request Forgery - CSRF
 
 1. [Messenger.com Site-Wide CSRF](https://whitton.io/articles/messenger-site-wide-csrf/) - [@fin1te](https://twitter.com/fin1te)
 2. [How I bypassed Facebook CSRF once again!](http://blog.darabi.me/2016/05/how-i-bypassed-facebook-csrf-in-2016.html) `broken link` - [Pouya Darabi](https://twitter.com/Pouyadarabi)
+3. [Exploiting Client-Side Path Traversal to Perform CSRF - Introducing CSPT2CSRF](https://blog.doyensec.com/2024/07/02/cspt2csrf.html) - Maxence Schmitt
+4. [SameSite: Hax - Exploiting CSRF With The Default SameSite Policy](https://pulsesecurity.co.nz/articles/samesite-lax-csrf) - Will Boucher
+5. [Stealing Etsy's CSRF Token with S3 Bucket](https://blog.dr4cun0.com/posts/stealing-etsys-csrf-token-with-s3-bucket/) - [Dhaval](https://twitter.com/17haval)
 
 ###### Server Side Request Forgery - SSRF
 
 1. [SSRF at Facebook Update Subscription Menu](https://blog.dr4cun0.com/posts/ssrf-at-update-subscription-menu/) - [Dhaval](https://twitter.com/17haval)
 2. [Ok Google, Give Me All Your Internal DNS Information](https://www.rcesecurity.com/2017/03/ok-google-give-me-all-your-internal-dns-information/) - [Julien Ahrens](https://twitter.com/mrtuxracer)
 3. [SSRF to GCP Metadata: Stealing a Service Account Token With gopher://](https://dark-moon.org/blog/ssrf-gcp-metadata-token-theft/)
+4. [Novel SSRF Technique Involving HTTP Redirect Loops](https://www.slcyber.io/research/novel-ssrf-technique-involving-http-redirect-loops) - [Shubham Shah](https://twitter.com/infosec_au)
+5. [Into the Borg - SSRF inside Google production network](https://opnsec.com/2018/07/into-the-borg-ssrf-inside-google-production-network/) - OpnSec
+6. [How I Chained 4 vulnerabilities on GitHub Enterprise, From SSRF Execution Chain to RCE!](https://blog.orange.tw/posts/2017-07-how-i-chained-4-vulnerabilities-on/) - [Orange Tsai](https://twitter.com/orange_8361)
+7. [When GPTs Call Home: Exploiting SSRF in ChatGPT's Custom Actions](https://infosecwriteups.com/when-gpts-call-home-exploiting-ssrf-in-chatgpts-custom-actions-5df9df27dbe9) - SirLeeroyJenkins
 
 ###### Application/Business Logic
 
 1. [Facebook Simple Technical Bug worth 7500$](http://ashishpadelkar.com/index.php/2015/09/23/facebook-simple-technical-bug-worth-7500/) `broken link` - [Ashish Padelkar](https://twitter.com/ashish_padelkar)
 2. [How I Could Steal Money from Instagram, Google and Microsoft](https://www.arneswinnen.net/2016/07/how-i-could-steal-money-from-instagram-google-and-microsoft/) - [Arne Swinnen](https://twitter.com/arneswinnen)
 3. [How anyone could have used Uber to ride for free!](http://www.anandpraka.sh/2017/03/how-anyone-could-have-used-uber-to-ride.html)
+4. [Smashing the state machine: the true potential of web race conditions](https://portswigger.net/research/smashing-the-state-machine) - [James Kettle](https://twitter.com/albinowax)
+5. [Splitting the email atom: exploiting parsers to bypass access controls](https://portswigger.net/research/splitting-the-email-atom) - [Gareth Heyes](https://twitter.com/garethheyes)
+6. [Hacking Kia: Remotely Controlling Cars With Just a License Plate](https://samcurry.net/hacking-kia) - [Sam Curry](https://twitter.com/samwcyo)
+7. [Hacking Subaru: Tracking and Controlling Cars via the STARLINK Admin Panel](https://samcurry.net/hacking-subaru) - [Sam Curry](https://twitter.com/samwcyo)
 
 ###### SQL Injection - SQLi
 
 1. [Popping a shell on the Oculus developer portal](https://bitquark.co.uk/blog/2014/08/31/popping_a_shell_on_the_oculus_developer_portal) `broken link` - [Bitquark](https://twitter.com/Bitquark)
 2. [SQLi + XXE + File path traversal Deutsche Telekom](https://www.ibrahim-elsayed.com/?p=150) `broken link` - [Ibrahim M. El-Sayed](https://twitter.com/ibrahim_mosaad)
 3. [GitHub Enterprise SQL Injection](http://blog.orange.tw/2017/01/bug-bounty-github-enterprise-sql-injection.html) - Orange Tsai
+4. [Bypassing airport security via SQL injection](https://ian.sh/tsa) - Ian Carroll
+5. [SQL Injection Isn't Dead: Smuggling Queries at the Protocol Level (PDF)](https://media.defcon.org/DEF%20CON%2032/DEF%20CON%2032%20presentations/DEF%20CON%2032%20-%20Paul%20Gerste%20-%20SQL%20Injection%20Isn%27t%20Dead%20Smuggling%20Queries%20at%20the%20Protocol%20Level.pdf) - [Paul Gerste](https://twitter.com/pspaul95)
+6. [A Novel Technique for SQL Injection in PDO's Prepared Statements](https://www.slcyber.io/research/a-novel-technique-for-sql-injection-in-pdos-prepared-statements) - Adam Kues
+7. [plORMbing your Django ORM](https://www.elttam.com/blog/plormbing-your-django-orm/) - Alex Brown
+8. [ORM Leaking More Than You Joined For](https://www.elttam.com/blog/leaking-more-than-you-joined-for/) - Alex Brown
 
 ###### Insecure Direct Object Reference - IDOR
 
 1. [Facebook Vulnerability - Delete Any Video on Facebook](http://danmelamed.blogspot.in/2017/01/facebook-vulnerability-delete-any-video.html) - [Dan Melamed](https://twitter.com/danmelamed)
 2. [Confirming new email/mobile number bug in Facebook](https://youtu.be/4euBQCMxlE8) - Lokesh Kumar
 3. [How I hacked 62.5 million Zomato Users](http://www.anandpraka.sh/2015/06/how-i-hacked-zomatocom-to-see-data-of.html) - [Anand Prakash](https://twitter.com/sehacure)
+4. [Would you like an IDOR with that? Leaking 64 million McDonald's job applications](https://ian.sh/mcdonalds) - Ian Carroll
+5. [Web Hackers vs. The Auto Industry: Critical Vulnerabilities in Ferrari, BMW, Rolls Royce, Porsche, and More](https://samcurry.net/web-hackers-vs-the-auto-industry) - [Sam Curry](https://twitter.com/samwcyo)
 
 ###### Code Execution
 
@@ -126,27 +151,46 @@ The full list of blogs, writeups and POCs, grouped by category. Use the table of
 6. [GitHub Enterprise Remote Code Execution](http://exablue.de/blog/2017-03-15-github-enterprise-remote-code-execution.html) `broken link` - Markus Fenske
 7. [Escaping from Restricted Shell and Gaining Root Access](https://pentest.blog/unexpected-journey-4-escaping-from-restricted-shell-and-gaining-root-access-to-solarwinds-log-event-manager-siem-product/) - Mehmet Ince
 8. [GitHub Enterprise Remote Code Execution](https://www.exablue.de/blog/2017-03-15-github-enterprise-remote-code-execution.html) `broken link`
+9. [Confusion Attacks: Exploiting Hidden Semantic Ambiguity in Apache HTTP Server!](https://blog.orange.tw/posts/2024-08-confusion-attacks-en/) - [Orange Tsai](https://twitter.com/orange_8361)
+10. [WorstFit: Unveiling Hidden Transformers in Windows ANSI!](https://blog.orange.tw/posts/2025-01-worstfit-unveiling-hidden-transformers-in-windows-ansi/) - [Orange Tsai](https://twitter.com/orange_8361)
+11. [SOAPwn: Pwning .NET Framework Applications Through HTTP Client Proxies And WSDL](https://labs.watchtowr.com/soapwn-pwning-net-framework-applications-through-http-client-proxies-and-wsdl/) - [Piotr Bazydło](https://twitter.com/chudyPB)
+12. [Successful Errors: New Code Injection and SSTI Techniques](https://github.com/vladko312/Research_Successful_Errors) - Vladislav Korchagin
+13. [Dependency Confusion: How I Hacked Into Apple, Microsoft and Dozens of Other Companies](https://medium.com/@alex.birsan/dependency-confusion-4a5d60fec610) - Alex Birsan
+14. [ShadowPanel: Pre-Auth RCE in CyberPanel](https://pentera.io/resources/research/pre-auth-rce-chain-cyberpanel/) - Nir Chako
 
 ###### Reverse Engineering
 
 1. [Unfolding obfuscated code with Reven (part 1)](http://blog.tetrane.com/2016/11/reversing-f4b-challenge-part1.html) `broken link`
 2. [Unfolding obfuscated code with Reven (part 2)](http://blog.tetrane.com/2016/11/reversing-f4b-challenge-part2.html) `broken link`
 3. [Three roads lead to Rome](http://blogs.360.cn/360safe/2016/11/29/three-roads-lead-to-rome-2/) `broken link` - Luke Viruswalker
+4. [Defeating Anti-Reverse Engineering: A Deep Dive into the 'Trouble' Binary](https://binary.ninja/2026/01/23/reversing-linux-anti-re.html) - Xusheng Li
+5. [Reverse Engineering Tiktok's VM Obfuscation (Part 1)](https://nullpt.rs/reverse-engineering-tiktok-vm-1) - veritas
+6. [A deep dive into an NSO zero-click iMessage exploit: Remote Code Execution](https://projectzero.google/2021/12/a-deep-dive-into-nso-zero-click.html) - Ian Beer & Samuel Groß
+7. [Breaking the Seal: Static Deobfuscation of JSCeal's Compiled V8 Bytecode](https://research.checkpoint.com/2026/breaking-the-seal-static-deobfuscation-of-jsceals-compiled-v8-bytecode/) - [hasherezade](https://twitter.com/hasherezade)
 
 ###### DNS Related
 
 1. [Hijacking Broken Nameservers to Compromise Your Target](https://thehackerblog.com/respect-my-authority-hijacking-broken-nameservers-to-compromise-your-target/) - [@IAmMandatory](https://twitter.com/IAmMandatory)
 2. [That (.) Which Made The Difference](https://blog.dr4cun0.com/posts/that-which-made-the-difference/) - [Dhaval](https://twitter.com/17haval)
 3. [Domain Fronting Via Cloudfront Alternate Domains](https://www.mdsec.co.uk/2017/02/domain-fronting-via-cloudfront-alternate-domains/) `broken link` - [Vincent Yiu](https://twitter.com/vysecurity)
+4. [We Spent $20 To Achieve RCE And Accidentally Became The Admins Of .MOBI](https://labs.watchtowr.com/we-spent-20-to-achieve-rce-and-accidentally-became-the-admins-of-mobi/) - Benjamin Harris & Aliz Hammond
+5. [can I speak to your manager? hacking root EPP servers to take control of zones](https://hackcompute.com/hacking-epp-servers/) - Sam Curry, Brett Buerhaus, Rhys Elsmore & Shubham Shah
 
 ###### Brute-force
 
 1. [How I could have hacked all Facebook accounts](http://www.anandpraka.sh/2016/03/how-i-could-have-hacked-your-facebook.html) - [Anand Prakash](https://twitter.com/sehacure)
+2. [How I Could Have Hacked Any Instagram Account](https://thezerohack.com/hack-any-instagram) - [Laxman Muthiyah](https://twitter.com/laxmanmuthiyah)
+3. [How I Might Have Hacked Any Microsoft Account](https://thezerohack.com/how-i-might-have-hacked-any-microsoft-account) - [Laxman Muthiyah](https://twitter.com/laxmanmuthiyah)
+4. [Leaking the phone number of any Google user](https://brutecat.com/articles/leaking-google-phones) - [brutecat](https://twitter.com/brutecat)
 
 ###### Subdomain Takeover
 
 1. [Hijacking tons of Instapage expired users Domains & Subdomains](http://www.geekboy.ninja/blog/tag/hackerone-subdomain-takeover) - [@emgeekboy](https://twitter.com/emgeekboy)
 2. [The story of EV-SSL, AWS and trailing dot domains](https://labs.detectify.com/2016/10/05/the-story-of-ev-ssl-aws-and-trailing-dot-domains/) - [Detectify](https://twitter.com/detectify)
+3. [Subdomain Takeover: Basics](https://0xpatrik.com/subdomain-takeover-basics/) - [Patrik Hudak](https://twitter.com/0xpatrik)
+4. [Taking over US Treasury subdomains for $3 each](https://www.intruder.io/research/taking-over-us-treasury-subdomains-for-3-each) - Tom Steer
+5. [Eliminating Dangling Elastic IP Takeovers with Ghostbuster](https://www.slcyber.io/research/eliminating-dangling-elastic-ip-takeovers-with-ghostbuster) - [Shubham Shah](https://twitter.com/infosec_au)
+6. [8 Million Requests Later, We Made The SolarWinds Supply Chain Attack Look Amateur](https://labs.watchtowr.com/8-million-requests-later-we-made-the-solarwinds-supply-chain-attack-look-amateur/) - Benjamin Harris, Aliz Hammond & Pinaki Mondal
 
 ###### Open URL Redirection
 
@@ -154,22 +198,51 @@ The full list of blogs, writeups and POCs, grouped by category. Use the table of
 2. [Facebook Whitehat Vulnerability for 2013: Open Redirection in Facebook Mobile](https://prakharprasad.com/facebook-whitehat-vulnerability-for-2013-open-redirection-in-facebook-mobile/) - [Prakhar Prasad](https://twitter.com/prakharprasad)
 3. [Dropbox Team Website Open Redirection](https://prakharprasad.com/dropbox-team-website-open-redirection/) - [Prakhar Prasad](https://twitter.com/prakharprasad)
 4. [Bypassing SoundCloud’s protection for open redirections](https://strukt93.wordpress.com/2017/03/09/bypassing-soundclouds-protection-for-open-redirections/) - strukt93
+5. [Cobalt Pentest Case Study: OAuth Redirect to Account Takeover](https://www.cobalt.io/blog/cobalt-pentest-case-study-oauth-redirect-to-account-takeover) - Edu Garcia
+6. [XSS-Leak: Leaking Cross-Origin Redirects](https://blog.babelo.xyz/posts/cross-site-subdomain-leak/) - Salvatore Abello
 
 ###### XML Attacks
 
 1. [eXtensible Markup Language Attacks](https://raviramesh.info/xml-attacks.html) - [Ravi Paghdal](https://twitter.com/_raviramesh)
+2. [From blind XXE to root-level file read access](https://honoki.net/2018/12/12/from-blind-xxe-to-root-level-file-read-access/) - [honoki](https://twitter.com/honoki)
+3. [Exploiting XXE with local DTD files](https://mohemiv.com/all/exploiting-xxe-with-local-dtd-files/) - [Arseniy Sharoglazov](https://twitter.com/_mohemiv)
+4. [Simple Bugs in SAML Apps - Oracle Commerce Cloud](https://www.intruder.io/research/simple-bugs-in-saml-apps---oracle-commerce-cloud) - Cale Anderson
+5. [Sign in as anyone: Bypassing SAML SSO authentication with parser differentials](https://github.blog/security/sign-in-as-anyone-bypassing-saml-sso-authentication-with-parser-differentials/) - Peter Stöckli
+6. [SAML roulette: the hacker always wins](https://portswigger.net/research/saml-roulette-the-hacker-always-wins) - [Gareth Heyes](https://twitter.com/garethheyes)
 
 ###### HTTP Request Smuggling Desync Attack
 
 1. [HTTP Request Smuggling Desync Attack](https://github.com/nachiketrathod/HTTP.Request.Smuggling.Desync.Attack)
+2. [HTTP Desync Attacks: Request Smuggling Reborn](https://portswigger.net/research/http-desync-attacks-request-smuggling-reborn) - [James Kettle](https://twitter.com/albinowax)
+3. [Browser-Powered Desync Attacks: A New Frontier in HTTP Request Smuggling](https://portswigger.net/research/browser-powered-desync-attacks) - [James Kettle](https://twitter.com/albinowax)
+4. [Unveiling TE.0 HTTP Request Smuggling: Discovering a Critical Vulnerability in Thousands of Google Cloud Websites](https://www.bugcrowd.com/blog/unveiling-te-0-http-request-smuggling-discovering-a-critical-vulnerability-in-thousands-of-google-cloud-websites/) - [Paolo Arnolfo](https://twitter.com/sw33tLie)
+5. [Funky chunks: abusing ambiguous chunk line terminators for request smuggling](https://w4ke.info/2025/06/18/funky-chunks.html) - [Jeppe Bonde Weikop](https://twitter.com/__w4ke)
+6. [HTTP/1.1 must die: the desync endgame](https://portswigger.net/research/http1-must-die) - [James Kettle](https://twitter.com/albinowax)
+7. [CRLF-Powered Desync Attacks: Beheading HTTP Streams](https://portswigger.net/research/crlf-powered-desync-attacks) - [Tom Stacey](https://twitter.com/t0xodile)
 
 ###### Research Papers
 
 1. [The Complete Guide to CORS (In)Security](https://www.bedefended.com/papers/cors-security-guide) - [Davide Danelon](https://twitter.com/TwiceDi)
+2. [Web Cache Deception Escalates!](https://www.usenix.org/conference/usenixsecurity22/presentation/mirheidari) - Seyed Ali Mirheidari et al.
+3. [Cookie Crumbles: Breaking and Fixing Web Session Integrity](https://www.usenix.org/conference/usenixsecurity23/presentation/squarcina) - Marco Squarcina et al.
+4. [Framing Frames: Bypassing Wi-Fi Encryption by Manipulating Transmit Queues (PDF)](https://papers.mathyvanhoef.com/usenix2023-wifi.pdf) - Domien Schepers, Aanjhan Ranganathan & Mathy Vanhoef
+5. [Terrapin Attack: Breaking SSH Channel Integrity By Sequence Number Manipulation](https://terrapin-attack.com/) - Fabian Bäumer, Marcus Brinkmann & Jörg Schwenk
 
 ###### Hardware
 
 1. [Unlocking the Silicon - Hardware Reversing an ATmega16A CTF Board](https://blog.dr4cun0.com/posts/unlocking-silicon-hardware-reversing-atmega16a-ctf/)
+2. [Recovering the Flags from a DEF CON 34 BBV Firmware Dump](https://blog.dr4cun0.com/posts/defcon-34-bbv-ctf-firmware-dump-writeup/) - [Dhaval](https://twitter.com/17haval)
+3. [Inside the DEF CON 34 BBV Badge - Rebuilding the Firmware in C](https://blog.dr4cun0.com/posts/bbv-ctf-2026-badge-firmware-rebuilt-in-c/) - [Dhaval](https://twitter.com/17haval)
+4. [Reading an Inverted UART Console on a Cable Set-Top Box](https://blog.dr4cun0.com/posts/reading-an-inverted-uart-set-top-box-console/) - [Dhaval](https://twitter.com/17haval)
+5. [Turning an ESP32 into a UART Reader/Writer That Finds the Settings Itself](https://blog.dr4cun0.com/posts/esp32-uart-reader-writer-that-finds-the-settings/) - [Dhaval](https://twitter.com/17haval)
+6. [UART Serial Connection to D-Link Router - Complete Guide](https://blog.dr4cun0.com/posts/uart-dlink-router-connection/) - [Dhaval](https://twitter.com/17haval)
+7. [How to Hack Hardware using UART](https://www.blackhillsinfosec.com/how-to-hack-hardware-using-uart/) - Ray Felch
+8. [Router Analysis Part 1: UART Discovery and SPI Flash Extraction](https://wrongbaud.github.io/posts/router-teardown) - [wrongbaud](https://twitter.com/wrongbaud)
+9. [MindShaRE: Hardware Reversing with the Belkin Surf N300 Router](https://www.zerodayinitiative.com/blog/2019/6/6/mindshare-hardware-reversing-with-the-belkin-surf-n300-router) - [Vincent Lee](https://twitter.com/trendytofu)
+10. [Extracting BitLocker keys from a TPM](https://pulsesecurity.co.nz/articles/TPM-sniffing) - Denis Andzakovic
+11. [Dumping and extracting the SpaceX Starlink User Terminal firmware](https://www.esat.kuleuven.be/cosic/blog/dumping-and-extracting-the-spacex-starlink-user-terminal-firmware/) - Lennert Wouters
+12. [How to voltage fault injection](https://www.synacktiv.com/publications/how-to-voltage-fault-injection) - Théo Gordyjan
+13. [Breaking Espressif's ESP32 V3: Program Counter Control with Computed Values using Fault Injection](https://www.usenix.org/conference/woot24/presentation/delvaux) - Jeroen Delvaux et al.
 
 ###### Miscellaneous
 
@@ -183,6 +256,22 @@ The full list of blogs, writeups and POCs, grouped by category. Use the table of
 8. [Stealing Messenger.com Login Nonces](https://stephensclafani.com/2017/03/21/stealing-messenger-com-login-nonces/) `broken link` - [Stephen Sclafani](https://twitter.com/Stephen)
 9. [Escaping a Python sandbox with a memory corruption bug](https://medium.com/@gabecpike/python-sandbox-escape-via-a-memory-corruption-bug-19dde4d5fea5) - Gabe Pike
 10. [Uploading web.config for Fun and Profit 2](https://soroush.secproject.com/blog/2019/08/uploading-web-config-for-fun-and-profit-2/) `broken link` - [Soroush Dalili](https://twitter.com/irsdl)
+11. [Top 10 web hacking techniques of 2025](https://portswigger.net/research/top-10-web-hacking-techniques-of-2025) - [James Kettle](https://twitter.com/albinowax)
+12. [Top 10 web hacking techniques of 2024](https://portswigger.net/research/top-10-web-hacking-techniques-of-2024) - [James Kettle](https://twitter.com/albinowax)
+13. [Practical Web Cache Poisoning](https://portswigger.net/research/practical-web-cache-poisoning) - [James Kettle](https://twitter.com/albinowax)
+14. [Gotta cache 'em all: bending the rules of web cache exploitation](https://portswigger.net/research/gotta-cache-em-all) - Martin Doyhenard
+15. [ChatGPT Account Takeover - Wildcard Web Cache Deception](https://nokline.github.io/bugbounty/2024/02/04/ChatGPT-ATO.html) - [Harel](https://twitter.com/h4r3l)
+16. [Next.js, cache, and chains: the stale elixir](https://zhero-web-sec.github.io/research-and-things/nextjs-cache-and-chains-the-stale-elixir) - [Rachid Allam](https://twitter.com/zhero___)
+17. [Listen to the whispers: web timing attacks that actually work](https://portswigger.net/research/listen-to-the-whispers-web-timing-attacks-that-actually-work) - [James Kettle](https://twitter.com/albinowax)
+18. [Account hijacking using "dirty dancing" in sign-in OAuth-flows](https://labs.detectify.com/writeups/account-hijacking-using-dirty-dancing-in-sign-in-oauth-flows/) - [Frans Rosén](https://twitter.com/fransrosen)
+19. [OAuth Non-Happy Path to ATO](https://blog.voorivex.team/oauth-non-happy-path-to-ato) - [Omid](https://twitter.com/omidxrz)
+20. [Hijacking OAUTH flows via Cookie Tossing](https://labs.snyk.io/resources/hijacking-oauth-flows-via-cookie-tossing/) - Elliot Ward
+21. [Cross-Site ETag Length Leak](https://blog.arkark.dev/2025/12/26/etag-length-leak) - [Takeshi Kaneko](https://twitter.com/arkark_)
+22. [DoubleClickjacking: A New Era of UI Redressing](https://www.paulosyibelo.com/2024/12/doubleclickjacking-what.html) - [Paulos Yibelo](https://twitter.com/PaulosYibelo)
+23. [SMTP Smuggling - Spoofing E-Mails Worldwide](https://sec-consult.com/blog/detail/smtp-smuggling-spoofing-e-mails-worldwide/) - [Timo Longin](https://twitter.com/timolongin)
+24. [Leaked Secrets and Unlimited Miles: Hacking the Largest Airline and Hotel Rewards Platform](https://samcurry.net/points-com) - [Sam Curry](https://twitter.com/samwcyo)
+25. [Heartbleed at Slack's Status Server](https://blog.dr4cun0.com/posts/heartbleed-at-slacks-status-server/) - [Dhaval](https://twitter.com/17haval)
+26. [Silently Using Facebook XMPP](https://blog.dr4cun0.com/blog/silently-using-facebook-xmpp/) - [Dhaval](https://twitter.com/17haval)
 
 ###### Extras
 
