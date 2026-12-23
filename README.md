@@ -86,6 +86,11 @@ The full list of blogs, writeups and POCs, grouped by category. Use the table of
 18. [Mutation XSS via namespace confusion - DOMPurify < 2.0.17 bypass](https://securitum.com/mutation-xss-via-mathml-mutation-dompurify-2-0-17-bypass.html) - [Michał Bentkowski](https://twitter.com/SecurityMB)
 19. [CVE-2024-4367 - Arbitrary JavaScript execution in PDF.js](https://codeanlabs.com/2024/05/cve-2024-4367-arbitrary-js-execution-in-pdf-js/) - Thomas Rinsma
 20. [XSS at Blogger](https://blog.dr4cun0.com/blog/xss_at_blogger/) - [Dhaval](https://twitter.com/17haval)
+21. [Bypassing WAFs with the phantom $Version cookie](https://portswigger.net/research/bypassing-wafs-with-the-phantom-version-cookie) - Zakhar Fedotkin
+22. [Achieving the impossible: XSS in innerHTML without equals](https://portswigger.net/research/achieving-the-impossible-xss-in-innerhtml-without-equals) - [Gareth Heyes](https://twitter.com/garethheyes)
+23. [onwebkitplaybacktargetavailabilitychanged?! New exotic events in the XSS cheat sheet](https://portswigger.net/research/new-exotic-events-in-the-xss-cheat-sheet) - [Gareth Heyes](https://twitter.com/garethheyes)
+24. [How we invented the Tesla DOM DOOM XSS](https://detectify.com/blog/how-we-invented-the-tesla-dom-doom-xss) - Linus Särud
+25. [Building an XSS polyglot through SWF and CSP](https://detectify.com/blog/building-an-xss-polyglot-through-swf-and-csp) - [Frans Rosén](https://twitter.com/fransrosen)
 
 ###### Cross Origin Resource Sharing Exploitation
 
@@ -93,6 +98,10 @@ The full list of blogs, writeups and POCs, grouped by category. Use the table of
 2. [Exploiting CORS misconfigurations for Bitcoins and bounties](https://portswigger.net/research/exploiting-cors-misconfigurations-for-bitcoins-and-bounties) - [James Kettle](https://twitter.com/albinowax)
 3. [CORS: A complete guide to exploiting advanced CORS misconfiguration vulnerabilities](https://www.intigriti.com/researchers/blog/hacking-tools/exploiting-cors-misconfiguration-vulnerabilities) - blackbird-eu
 4. [CORS Misconfiguration to Account Takeover](https://maajix.github.io/posts/cors-to-ato) - maajix
+5. [Account Takeover via CORS Misconfiguration on an OAuth PAR Endpoint](https://faseel.app/research/cors-oauth-par-account-takeover) - Faseel Infosec
+6. [Fun With CORS](https://blog.cyberadvisors.com/technical-blog/blog/fun-with-cors) - Cyber Advisors
+7. [CORS misconfig | Account Takeover (HackerOne #426147)](https://hackerone.com/reports/426147) - nahoragg
+8. [Myndr CORS Misconfiguration (HackerOne #3930957)](https://hackerone.com/reports/3930957) - hackwithshubh
 
 ###### Cross Site Request Forgery - CSRF
 
@@ -101,6 +110,9 @@ The full list of blogs, writeups and POCs, grouped by category. Use the table of
 3. [Exploiting Client-Side Path Traversal to Perform CSRF - Introducing CSPT2CSRF](https://blog.doyensec.com/2024/07/02/cspt2csrf.html) - Maxence Schmitt
 4. [SameSite: Hax - Exploiting CSRF With The Default SameSite Policy](https://pulsesecurity.co.nz/articles/samesite-lax-csrf) - Will Boucher
 5. [Stealing Etsy's CSRF Token with S3 Bucket](https://blog.dr4cun0.com/posts/stealing-etsys-csrf-token-with-s3-bucket/) - [Dhaval](https://twitter.com/17haval)
+6. [CSRF Protection Bypass in Play Framework](https://blog.doyensec.com/2020/08/20/playframework-csrf-bypass.html) - Luca Carettoni
+7. [Bypassing CSRF token validation](https://portswigger.net/web-security/csrf/bypassing-token-validation) - PortSwigger
+8. [Bypassing Referer-based CSRF defenses](https://portswigger.net/web-security/csrf/bypassing-referer-based-defenses) - PortSwigger
 
 ###### Server Side Request Forgery - SSRF
 
@@ -111,6 +123,11 @@ The full list of blogs, writeups and POCs, grouped by category. Use the table of
 5. [Into the Borg - SSRF inside Google production network](https://opnsec.com/2018/07/into-the-borg-ssrf-inside-google-production-network/) - OpnSec
 6. [How I Chained 4 vulnerabilities on GitHub Enterprise, From SSRF Execution Chain to RCE!](https://blog.orange.tw/posts/2017-07-how-i-chained-4-vulnerabilities-on/) - [Orange Tsai](https://twitter.com/orange_8361)
 7. [When GPTs Call Home: Exploiting SSRF in ChatGPT's Custom Actions](https://infosecwriteups.com/when-gpts-call-home-exploiting-ssrf-in-chatgpts-custom-actions-5df9df27dbe9) - SirLeeroyJenkins
+8. [SSRF Cross Protocol Redirect Bypass](https://blog.doyensec.com/2023/03/16/ssrf-remediation-bypass.html) - Szymon Drosdzol
+9. [Abusing Reverse Proxies, Part 1: Metadata](https://projectdiscovery.io/blog/abusing-reverse-proxies-metadata) - ProjectDiscovery
+10. [How Neo found an SSRF vulnerability in Faraday](https://projectdiscovery.io/blog/how-neo-found-an-ssrf-vulnerability-in-faraday-and-why-it-matters-for-every-team-that-ships-code) - ProjectDiscovery
+11. [Server-Side Request Forgery using Javascript allows to exfill data from Google Metadata (HackerOne #530974)](https://hackerone.com/reports/530974) - nahamsec
+12. [SSRF in Search.gov via ?url= parameter (HackerOne #514224)](https://hackerone.com/reports/514224) - niwasaki
 
 ###### Application/Business Logic
 
@@ -121,6 +138,10 @@ The full list of blogs, writeups and POCs, grouped by category. Use the table of
 5. [Splitting the email atom: exploiting parsers to bypass access controls](https://portswigger.net/research/splitting-the-email-atom) - [Gareth Heyes](https://twitter.com/garethheyes)
 6. [Hacking Kia: Remotely Controlling Cars With Just a License Plate](https://samcurry.net/hacking-kia) - [Sam Curry](https://twitter.com/samwcyo)
 7. [Hacking Subaru: Tracking and Controlling Cars via the STARLINK Admin Panel](https://samcurry.net/hacking-subaru) - [Sam Curry](https://twitter.com/samwcyo)
+8. [A Race to the Bottom - Database Transactions Undermining Your AppSec](https://blog.doyensec.com/2024/07/11/database-race-conditions.html) - Viktor Chuchurski
+9. [Hacking Millions of Modems (and Investigating Who Hacked My Modem)](https://samcurry.net/hacking-millions-of-modems) - [Sam Curry](https://twitter.com/samwcyo)
+10. [Hacking Google with A.I. for $500,000](https://brutecat.com/articles/hacking-google-with-ai/) - [brutecat](https://twitter.com/brutecat)
+11. [How I made LastPass give me all your passwords](https://detectify.com/blog/how-i-made-lastpass-give-me-all-your-passwords) - Mathias Karlsson
 
 ###### SQL Injection - SQLi
 
@@ -132,6 +153,7 @@ The full list of blogs, writeups and POCs, grouped by category. Use the table of
 6. [A Novel Technique for SQL Injection in PDO's Prepared Statements](https://www.slcyber.io/research/a-novel-technique-for-sql-injection-in-pdos-prepared-statements) - Adam Kues
 7. [plORMbing your Django ORM](https://www.elttam.com/blog/plormbing-your-django-orm/) - Alex Brown
 8. [ORM Leaking More Than You Joined For](https://www.elttam.com/blog/leaking-more-than-you-joined-for/) - Alex Brown
+9. [Pre-Auth SQL Injection to RCE - Fortinet FortiWeb Fabric Connector (CVE-2025-25257)](https://labs.watchtowr.com/pre-auth-sql-injection-to-rce-fortinet-fortiweb-fabric-connector-cve-2025-25257/) - watchTowr Labs
 
 ###### Insecure Direct Object Reference - IDOR
 
@@ -157,6 +179,20 @@ The full list of blogs, writeups and POCs, grouped by category. Use the table of
 12. [Successful Errors: New Code Injection and SSTI Techniques](https://github.com/vladko312/Research_Successful_Errors) - Vladislav Korchagin
 13. [Dependency Confusion: How I Hacked Into Apple, Microsoft and Dozens of Other Companies](https://medium.com/@alex.birsan/dependency-confusion-4a5d60fec610) - Alex Birsan
 14. [ShadowPanel: Pre-Auth RCE in CyberPanel](https://pentera.io/resources/research/pre-auth-rce-chain-cyberpanel/) - Nir Chako
+15. [A New Attack Surface on MS Exchange Part 1 - ProxyLogon!](https://blog.orange.tw/posts/2021-08-proxylogon-a-new-attack-surface-on-ms-exchange-part-1/) - [Orange Tsai](https://twitter.com/orange_8361)
+16. [A New Attack Surface on MS Exchange Part 3 - ProxyShell!](https://blog.orange.tw/posts/2021-08-proxyshell-a-new-attack-surface-on-ms-exchange-part-3/) - [Orange Tsai](https://twitter.com/orange_8361)
+17. [Attacking SSL VPN - Part 1: PreAuth RCE on Palo Alto GlobalProtect](https://blog.orange.tw/posts/2019-07-attacking-ssl-vpn-part-1-preauth-rce-on-palo-alto/) - [Orange Tsai](https://twitter.com/orange_8361)
+18. [The Last Proof of Human Craft: Forging a Microsoft Edge Full Chain with Logic Bugs Only!](https://blog.orange.tw/posts/2026-10-the-last-proof-of-human-craft-browser-full-chain/) - [Orange Tsai](https://twitter.com/orange_8361)
+19. [StubZero: $148,337 RCE in Google Cloud Production](https://brutecat.com/articles/google-cloud-rce/) - [brutecat](https://twitter.com/brutecat)
+20. [NemesIIS: Pre-Authentication Remote Code Execution in Microsoft IIS and ASP.NET Framework](https://www.slcyber.io/research/nemesiis) - Searchlight Research Team
+21. [IngressNightmare: Unauth RCE in Ingress NGINX (CVE-2025-1974)](https://projectdiscovery.io/blog/ingressnightmare-unauth-rce-in-ingress-nginx) - ProjectDiscovery
+22. [Zimbra - Remote Command Execution (CVE-2024-45519)](https://projectdiscovery.io/blog/zimbra-remote-code-execution) - ProjectDiscovery
+23. [JetBrains TeamCity RCE (CVE-2023-42793)](https://projectdiscovery.io/blog/cve-2023-42793-vulnerability-in-jetbrains-teamcity) - ProjectDiscovery
+24. [Authentication Bypass to RCE in Versa Concerto](https://projectdiscovery.io/blog/versa-concerto-authentication-bypass-rce) - ProjectDiscovery
+25. [Signature Validation Bypass Leading to RCE In Electron-Updater](https://blog.doyensec.com/2020/02/24/electron-updater-update-signature-bypass.html) - Lorenzo Stella
+26. [Progress ShareFile Pre-Auth RCE Chain (CVE-2026-2699 & CVE-2026-2701)](https://labs.watchtowr.com/youre-not-supposed-to-sharefile-with-everyone-progress-sharefile-pre-auth-rce-chain-cve-2026-2699-cve-2026-2701/) - watchTowr Labs
+27. [Attackers With Decompilers Strike Again - SmarterTools SmarterMail Auth Bypass (WT-2026-0001)](https://labs.watchtowr.com/attackers-with-decompilers-strike-again-smartertools-smartermail-wt-2026-0001-auth-bypass/) - [Piotr Bazydło](https://twitter.com/chudyPB)
+28. [Citrix NetScaler Pre-Auth RCE (CVE-2026-8452)](https://labs.watchtowr.com/youre-back-in-the-room-citrix-netscaler-pre-auth-rce-cve-2026-8452/) - watchTowr Labs
 
 ###### Reverse Engineering
 
@@ -167,6 +203,8 @@ The full list of blogs, writeups and POCs, grouped by category. Use the table of
 5. [Reverse Engineering Tiktok's VM Obfuscation (Part 1)](https://nullpt.rs/reverse-engineering-tiktok-vm-1) - veritas
 6. [A deep dive into an NSO zero-click iMessage exploit: Remote Code Execution](https://projectzero.google/2021/12/a-deep-dive-into-nso-zero-click.html) - Ian Beer & Samuel Groß
 7. [Breaking the Seal: Static Deobfuscation of JSCeal's Compiled V8 Bytecode](https://research.checkpoint.com/2026/breaking-the-seal-static-deobfuscation-of-jsceals-compiled-v8-bytecode/) - [hasherezade](https://twitter.com/hasherezade)
+8. [Leveraging Generative AI to Reverse Engineer XLoader](https://research.checkpoint.com/2025/generative-ai-for-reverse-engineering/) - Check Point Research
+9. [A journey in reversing UEFI Lenovo Passwords Management](https://www.synacktiv.com/publications/a-journey-in-reversing-uefi-lenovo-passwords-management) - Synacktiv
 
 ###### DNS Related
 
@@ -191,6 +229,11 @@ The full list of blogs, writeups and POCs, grouped by category. Use the table of
 4. [Taking over US Treasury subdomains for $3 each](https://www.intruder.io/research/taking-over-us-treasury-subdomains-for-3-each) - Tom Steer
 5. [Eliminating Dangling Elastic IP Takeovers with Ghostbuster](https://www.slcyber.io/research/eliminating-dangling-elastic-ip-takeovers-with-ghostbuster) - [Shubham Shah](https://twitter.com/infosec_au)
 6. [8 Million Requests Later, We Made The SolarWinds Supply Chain Attack Look Amateur](https://labs.watchtowr.com/8-million-requests-later-we-made-the-solarwinds-supply-chain-attack-look-amateur/) - Benjamin Harris, Aliz Hammond & Pinaki Mondal
+7. [Subdomain Takeover: Finding Candidates](https://0xpatrik.com/subdomain-takeover-candidates/) - [Patrik Hudak](https://twitter.com/0xpatrik)
+8. [Subdomain Takeover: Proof Creation for Bug Bounties](https://0xpatrik.com/takeover-proofs/) - [Patrik Hudak](https://twitter.com/0xpatrik)
+9. [Subdomain Takeover: Going for High Impact](https://0xpatrik.com/subdomain-takeover-impact/) - [Patrik Hudak](https://twitter.com/0xpatrik)
+10. [Taking over Azure DevOps Accounts with 1 Click](https://www.slcyber.io/research/taking-over-azure-devops-accounts-with-1-click) - Searchlight Research Team
+11. [Subdomain takeover via dangling DNS (HackerOne #2106886)](https://hackerone.com/reports/2106886) - skoll101
 
 ###### Open URL Redirection
 
@@ -200,6 +243,8 @@ The full list of blogs, writeups and POCs, grouped by category. Use the table of
 4. [Bypassing SoundCloud’s protection for open redirections](https://strukt93.wordpress.com/2017/03/09/bypassing-soundclouds-protection-for-open-redirections/) - strukt93
 5. [Cobalt Pentest Case Study: OAuth Redirect to Account Takeover](https://www.cobalt.io/blog/cobalt-pentest-case-study-oauth-redirect-to-account-takeover) - Edu Garcia
 6. [XSS-Leak: Leaking Cross-Origin Redirects](https://blog.babelo.xyz/posts/cross-site-subdomain-leak/) - Salvatore Abello
+7. [Open Redirect Leads to Account Takeover (HackerOne #905607)](https://hackerone.com/reports/905607) - abdilahrf_
+8. [Stealing Users OAuth Tokens through redirect_uri parameter (HackerOne #665651)](https://hackerone.com/reports/665651) - manshum12
 
 ###### XML Attacks
 
@@ -209,6 +254,8 @@ The full list of blogs, writeups and POCs, grouped by category. Use the table of
 4. [Simple Bugs in SAML Apps - Oracle Commerce Cloud](https://www.intruder.io/research/simple-bugs-in-saml-apps---oracle-commerce-cloud) - Cale Anderson
 5. [Sign in as anyone: Bypassing SAML SSO authentication with parser differentials](https://github.blog/security/sign-in-as-anyone-bypassing-saml-sso-authentication-with-parser-differentials/) - Peter Stöckli
 6. [SAML roulette: the hacker always wins](https://portswigger.net/research/saml-roulette-the-hacker-always-wins) - [Gareth Heyes](https://twitter.com/garethheyes)
+7. [The Fragile Lock: Novel Bypasses For SAML Authentication](https://portswigger.net/research/the-fragile-lock) - Zakhar Fedotkin
+8. [GitHub Enterprise SAML Authentication Bypass (CVE-2024-4985 / CVE-2024-9487)](https://projectdiscovery.io/blog/github-enterprise-saml-authentication-bypass) - ProjectDiscovery
 
 ###### HTTP Request Smuggling Desync Attack
 
@@ -227,6 +274,11 @@ The full list of blogs, writeups and POCs, grouped by category. Use the table of
 3. [Cookie Crumbles: Breaking and Fixing Web Session Integrity](https://www.usenix.org/conference/usenixsecurity23/presentation/squarcina) - Marco Squarcina et al.
 4. [Framing Frames: Bypassing Wi-Fi Encryption by Manipulating Transmit Queues (PDF)](https://papers.mathyvanhoef.com/usenix2023-wifi.pdf) - Domien Schepers, Aanjhan Ranganathan & Mathy Vanhoef
 5. [Terrapin Attack: Breaking SSH Channel Integrity By Sequence Number Manipulation](https://terrapin-attack.com/) - Fabian Bäumer, Marcus Brinkmann & Jörg Schwenk
+6. [A Flushing Attack on the DNS Cache](https://www.usenix.org/conference/usenixsecurity24/presentation/afek) - Yehuda Afek et al.
+7. [ResolverFuzz: Automated Discovery of DNS Resolver Vulnerabilities with Query-Response Fuzzing](https://www.usenix.org/conference/usenixsecurity24/presentation/zhang-qifan) - Qifan Zhang et al.
+8. [Rethinking the Security Threats of Stale DNS Glue Records](https://www.usenix.org/conference/usenixsecurity24/presentation/zhang-yunyi-rethinking) - Yunyi Zhang et al.
+9. [Stateful Least Privilege Authorization for the Cloud](https://www.usenix.org/conference/usenixsecurity24/presentation/cao-leo) - Leo Cao et al.
+10. [WEBRR: A Forensic System for Replaying and Investigating Web-Based Attacks in The Modern Web](https://www.usenix.org/conference/usenixsecurity24/presentation/allen) - Joey Allen et al.
 
 ###### Hardware
 
@@ -243,6 +295,33 @@ The full list of blogs, writeups and POCs, grouped by category. Use the table of
 11. [Dumping and extracting the SpaceX Starlink User Terminal firmware](https://www.esat.kuleuven.be/cosic/blog/dumping-and-extracting-the-spacex-starlink-user-terminal-firmware/) - Lennert Wouters
 12. [How to voltage fault injection](https://www.synacktiv.com/publications/how-to-voltage-fault-injection) - Théo Gordyjan
 13. [Breaking Espressif's ESP32 V3: Program Counter Control with Computed Values using Fault Injection](https://www.usenix.org/conference/woot24/presentation/delvaux) - Jeroen Delvaux et al.
+14. [nRF52 Debug Resurrection (APPROTECT Bypass) Part 1](https://www.limitedresults.com/results/nrf52-debug-resurrection-approtect-bypass) - LimitedResults
+15. [nRF52 Debug Resurrection (APPROTECT Bypass) Part 2](https://www.limitedresults.com/results/nrf52-debug-resurrection-approtect-bypass-part-2) - LimitedResults
+16. [Pwn the ESP32 Forever: Flash Encryption and Sec. Boot Keys Extraction](https://limitedresults.com/results/pwn-the-esp32-forever-flash-encryption-and-sec-boot-keys-extraction) - LimitedResults
+17. [Enter the EFM32 Gecko](https://limitedresults.com/results/enter-the-efm32-gecko) - LimitedResults
+18. [Nuvoton M2351 MKROM (ARMv8-M TrustZone Fault Injection)](https://limitedresults.com/results/nuvoton-m2351-mkrom-armv8-m-trustzone) - LimitedResults
+19. [Espressif ESP32: Glitching The OTP Data Transfer](https://raelize.com/blog/espressif-systems-esp32-glitching-otp-transfer/) - Raelize
+20. [Google Wifi Pro: Glitching from Root to EL3](https://raelize.com/blog/google-wifi-pro-glitching-from-root-to-el3-part-1-characterization/) - Raelize
+21. [setresuid: Glitching Google TV Streamer from ADB to Root (PDF)](https://raelize.com/upload/research/2025/hwio-nl-2025_setresuid-glitching-google-tv-streamer-from-adb-to-root.pdf) - Raelize
+22. [Bypassing debug password protection on the RH850 family using fault injection](https://blog.quarkslab.com/bypassing-debug-password-protection-on-the-rh850-family-using-fault-injection.html) - Philippe Azalbert
+23. [Laser Fault Injection on a Budget: RP2350 Edition](https://courk.cc/rp2350-challenge-laser) - Courk
+24. [Replicant: Reproducing a Fault Injection Attack on the Trezor One](https://voidstarsec.com/blog/replicant-part-1) - [wrongbaud](https://twitter.com/wrongbaud)
+25. [Alternative Approaches for Fault Injection Countermeasures (Part 3)](https://www.nccgroup.com/research/alternative-approaches-for-fault-injection-countermeasures-part-33/) - NCC Group
+26. [COSIC research exposes fundamental hardware flaw in highly protected cloud servers (Battering RAM)](https://www.esat.kuleuven.be/cosic/news/cosic-research-exposes-fundamental-hardware-flaw-in-highly-protected-cloud-servers/) - COSIC (KU Leuven)
+27. [Hardware Debugging for Reverse Engineers Part 2: JTAG, SSDs and Firmware Extraction](https://wrongbaud.github.io/posts/jtag-hdd/) - [wrongbaud](https://twitter.com/wrongbaud)
+28. [Brushing Up on Hardware Hacking Part 3 - SWD and OpenOCD](https://voidstarsec.com/blog/brushing-up-part-3) - [wrongbaud](https://twitter.com/wrongbaud)
+29. [JTAG Hacking with a Raspberry Pi](https://voidstarsec.com/blog/jtag-pifex) - [wrongbaud](https://twitter.com/wrongbaud)
+30. [Extending Scapy for Hardware Reverse Engineering](https://voidstarsec.com/blog/scapy-spi-reconstruction) - [wrongbaud](https://twitter.com/wrongbaud)
+31. [A Beginners Guide to I2C and Parallel Flash Extraction](https://voidstarsec.com/blog/i2c-parallel-flash) - [wrongbaud](https://twitter.com/wrongbaud)
+32. [Hardware Hacking 101: Getting a root shell via UART](https://riverloopsecurity.com/blog/2020/01/hw-101-uart/) - Taylor Centers
+33. [Hardware Hacking 101: Interfacing With SPI](https://riverloopsecurity.com/blog/2020/02/hw-101-spi/) - Anthony DeLorenzo
+34. [Hardware Hacking 101: Introduction to JTAG](https://riverloopsecurity.com/blog/2021/05/hw-101-jtag/) - Sue Mohieldin
+35. [Practical Reverse Engineering Part 1 - Hunting for Debug Ports](https://jcjc-dev.com/2016/04/08/reversing-huawei-router-1-find-uart/) - Juan Carlos Jimenez
+36. [Practical Reverse Engineering Part 5 - Digging Through the Firmware](https://jcjc-dev.com/2016/12/14/reversing-huawei-5-reversing-firmware/) - Juan Carlos Jimenez
+37. [Exploiting zero days in abandoned hardware](https://blog.trailofbits.com/2025/07/25/exploiting-zero-days-in-abandoned-hardware/) - Trail of Bits
+38. [Write-Up: SPI Flash for Bug Bounty Hunters](https://www.bugcrowd.com/resources/levelup/writeup-spi-flash-for-bug-bounty-hunters/) - Bugcrowd
+39. [Firmware Security Testing Methodologies Compared](https://www.ioactive.com/firmware-security-testing-methodology/) - Andrew McDonnell
+40. [DroneSec EMFI Research (PDF)](https://www.ioactive.com/wp-content/uploads/2025/05/DroneSec-GGonzalez.pdf) - IOActive
 
 ###### Miscellaneous
 
@@ -272,6 +351,8 @@ The full list of blogs, writeups and POCs, grouped by category. Use the table of
 24. [Leaked Secrets and Unlimited Miles: Hacking the Largest Airline and Hotel Rewards Platform](https://samcurry.net/points-com) - [Sam Curry](https://twitter.com/samwcyo)
 25. [Heartbleed at Slack's Status Server](https://blog.dr4cun0.com/posts/heartbleed-at-slacks-status-server/) - [Dhaval](https://twitter.com/17haval)
 26. [Silently Using Facebook XMPP](https://blog.dr4cun0.com/blog/silently-using-facebook-xmpp/) - [Dhaval](https://twitter.com/17haval)
+27. [Common OAuth Vulnerabilities](https://blog.doyensec.com/2025/01/30/oauth-common-vulnerabilities.html) - Jose Catalan & Szymon Drosdzol
+28. [Building a Secure Electron Auto-Updater](https://blog.doyensec.com/2026/02/16/electron-safe-updater.html) - Michael Pastor
 
 ###### Extras
 
@@ -280,6 +361,9 @@ The full list of blogs, writeups and POCs, grouped by category. Use the table of
 3. [GitHub's post-CSP journey](https://githubengineering.com/githubs-post-csp-journey/) - [Patrick Toomey](https://twitter.com/patricktoomey)
 4. [CORS — a guided tour](https://medium.com/statuscode/cors-a-guided-tour-4e72230a8739#.bqddn2c22) - Martin Splitt
 5. [Client Side Encryption Bypass](https://bhattsameer.github.io/2021/01/01/client-side-encryption-bypass-part-1.html) - [Sameer Bhatt](https://twitter.com/sameer_bhatt5)
+6. [XS-Leaks Wiki](https://xsleaks.dev/)
+7. [CSPT Resources](https://blog.doyensec.com/2025/03/27/cspt-resources.html) - Maxence Schmitt
+8. [CORS (cross-origin resource sharing) Tutorial & Examples](https://portswigger.net/web-security/cors) - PortSwigger
 
 ###### Credits
 
