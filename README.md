@@ -91,6 +91,21 @@ The full list of blogs, writeups and POCs, grouped by category. Use the table of
 23. [onwebkitplaybacktargetavailabilitychanged?! New exotic events in the XSS cheat sheet](https://portswigger.net/research/new-exotic-events-in-the-xss-cheat-sheet) - [Gareth Heyes](https://twitter.com/garethheyes)
 24. [How we invented the Tesla DOM DOOM XSS](https://detectify.com/blog/how-we-invented-the-tesla-dom-doom-xss) - Linus Särud
 25. [Building an XSS polyglot through SWF and CSP](https://detectify.com/blog/building-an-xss-polyglot-through-swf-and-csp) - [Frans Rosén](https://twitter.com/fransrosen)
+26. [XSS golfing with AI](https://portswigger.net/research/xss-golfing-with-ai) - Gareth Heyes
+27. [DOM Invader v3](https://portswigger.net/research/dom-invader-v3) - Gareth Heyes
+28. [Blind trust: stealing credentials through CSP](https://portswigger.net/research/blind-trust-stealing-credentials-through-csp) - Gareth Heyes
+29. [What's in a tag name? JavaScript, apparently](https://portswigger.net/research/whats-in-a-tag-name-javascript-apparently) - Gareth Heyes
+30. [CSS:the bomb inside your inbox](https://portswigger.net/research/css-the-bomb-inside-your-inbox) - Gareth Heyes
+31. [Exploiting Auth0 Defaults in XSS Attacks](https://www.elttam.com/blog/exploiting-auth0-defaults-in-xss-attacks) - Alex Brown
+32. [Cache Me If You Can: XSS in Cloudflare's /cdn-cgi/image/](https://www.slcyber.io/research/cache-me-if-you-can-xss-in-cloudflares-cdn-cgi-image) - Searchlight Research Team
+33. [Finding XSS in a million websites (cPanel CVE-2023-29489)](https://www.slcyber.io/research/finding-xss-in-a-million-websites-cpanel-cve-2023-29489) - Searchlight Research Team
+34. [Persistent XSS on Every AEM Cloud Site: CVE-2025-47114 & CVE-2025-47115](https://www.slcyber.io/research/how-we-got-persistent-xss-on-every-aem-cloud-site-thrice) - Searchlight Research Team
+35. [Reversing Citrix Gateway for XSS](https://www.slcyber.io/research/reversing-citrix-gateway-for-xss) - Searchlight Research Team
+36. [Two Bypasses for Chrome's Sanitizer API](https://www.slcyber.io/research/two-bypasses-for-chromes-sanitizer-api) - Searchlight Research Team
+37. [Unlocking Reflected XSS in the Astro framework](https://zhero-web-sec.github.io/research-and-things/unlocking-reflected-xss-in-the-astro-framework) - [Rachid Allam](https://twitter.com/zhero___)
+38. [Re:CACHE - Excessive reflection, type confusion, and 0-click SXSS on Next.js](https://zhero-web-sec.github.io/research-and-things/re-cache-excessive-reflection-type-confusion-and-0-click-sxss-on-nextjs) - [Rachid Allam](https://twitter.com/zhero___)
+39. [AlpacaMark: DOM Clobbering with Prototype Pollution and iframe's credentialless Trick](https://blog.arkark.dev/2025/05/30/alpaca-mark) - [Takeshi Kaneko](https://twitter.com/arkark_)
+40. [Forcing Quirks Mode with PHP Warnings + CSS Exfiltration without Network Requests](https://blog.arkark.dev/2025/09/08/asisctf-quals) - [Takeshi Kaneko](https://twitter.com/arkark_)
 
 ###### Cross Origin Resource Sharing Exploitation
 
@@ -113,6 +128,11 @@ The full list of blogs, writeups and POCs, grouped by category. Use the table of
 6. [CSRF Protection Bypass in Play Framework](https://blog.doyensec.com/2020/08/20/playframework-csrf-bypass.html) - Luca Carettoni
 7. [Bypassing CSRF token validation](https://portswigger.net/web-security/csrf/bypassing-token-validation) - PortSwigger
 8. [Bypassing Referer-based CSRF defenses](https://portswigger.net/web-security/csrf/bypassing-referer-based-defenses) - PortSwigger
+9. [A web cache deception chained to a CSRF, the recipe](https://zhero-web-sec.github.io/cache-deception-to-csrf/) - [Rachid Allam](https://twitter.com/zhero___)
+10. [Bypassing File Upload Restrictions To Exploit Client-Side Path Traversal](https://blog.doyensec.com/2025/01/09/cspt-file-upload.html) - Maxence Schmitt
+11. [CSPT the Eval Villain Way!](https://blog.doyensec.com/2024/12/03/cspt-with-eval-villain.html) - Dennis Goodlett
+12. [CSRF on launchpad.37signals.com OAuth2 authorization endpoint (Basecamp, HackerOne #850022)](https://hackerone.com/reports/850022) - carbon61
+13. [Login CSRF, Open Redirect, and Self-XSS Possible Exploitation (HackerOne SSO-SAML, #171398)](https://hackerone.com/reports/171398) - whhackersbr
 
 ###### Server Side Request Forgery - SSRF
 
@@ -128,6 +148,15 @@ The full list of blogs, writeups and POCs, grouped by category. Use the table of
 10. [How Neo found an SSRF vulnerability in Faraday](https://projectdiscovery.io/blog/how-neo-found-an-ssrf-vulnerability-in-faraday-and-why-it-matters-for-every-team-that-ships-code) - ProjectDiscovery
 11. [Server-Side Request Forgery using Javascript allows to exfill data from Google Metadata (HackerOne #530974)](https://hackerone.com/reports/530974) - nahamsec
 12. [SSRF in Search.gov via ?url= parameter (HackerOne #514224)](https://hackerone.com/reports/514224) - niwasaki
+13. [A Glossary of Blind SSRF Chains](https://www.slcyber.io/research/a-glossary-of-blind-ssrf-chains) - Searchlight Research Team
+14. [Digging for SSRF in NextJS apps](https://www.slcyber.io/research/digging-for-ssrf-in-nextjs-apps) - Searchlight Research Team
+15. [Abusing functionality to exploit a super SSRF in Jira Server (CVE-2022-26135)](https://www.slcyber.io/research/abusing-functionality-to-exploit-a-super-ssrf-in-jira-server-cve-2022-26135) - Searchlight Research Team
+16. [Discovering Full Read SSRF in Jamf (CVE-2021-39303 & CVE-2021-40809)](https://www.slcyber.io/research/discovering-full-read-ssrf-in-jamf-cve-2021-39303-cve-2021-40809) - Searchlight Research Team
+17. [Encrypting our way to SSRF in VMWare Workspace One UEM (CVE-2021-22054)](https://www.slcyber.io/research/encrypting-our-way-to-ssrf-in-vmware-workspace-one-uem-cve-2021-22054) - Searchlight Research Team
+18. [Turning bad SSRF to good SSRF: Websphere Portal (CVE-2021-27748)](https://www.slcyber.io/research/turning-bad-ssrf-to-good-ssrf-websphere-portal-cve-2021-27748) - Searchlight Research Team
+19. [Stealing administrative JWT's through post auth SSRF (CVE-2021-22056)](https://www.slcyber.io/research/stealing-administrative-jwts-through-post-auth-ssrf-cve-2021-22056) - Searchlight Research Team
+20. [Avoiding the paradox: A native full-read SSRF and one‑shot DoS in SvelteKit](https://zhero-web-sec.github.io/research-and-things/avoiding-the-paradox-a-native-full-read-ssrf-and-oneshot-dos-in-sveltekit) - [Rachid Allam](https://twitter.com/zhero___)
+21. [Server Side Request Forgery (SSRF) via Analytics Reports (HackerOne #2262382)](https://hackerone.com/reports/2262382) - megaman_
 
 ###### Application/Business Logic
 
@@ -142,6 +171,22 @@ The full list of blogs, writeups and POCs, grouped by category. Use the table of
 9. [Hacking Millions of Modems (and Investigating Who Hacked My Modem)](https://samcurry.net/hacking-millions-of-modems) - [Sam Curry](https://twitter.com/samwcyo)
 10. [Hacking Google with A.I. for $500,000](https://brutecat.com/articles/hacking-google-with-ai/) - [brutecat](https://twitter.com/brutecat)
 11. [How I made LastPass give me all your passwords](https://detectify.com/blog/how-i-made-lastpass-give-me-all-your-passwords) - Mathias Karlsson
+12. [Eclipse on Next.js: Conditioned exploitation of an intended race-condition](https://zhero-web-sec.github.io/research-and-things/eclipse-on-nextjs-conditioned-exploitation-of-an-intended-race-condition) - [Rachid Allam](https://twitter.com/zhero___)
+13. [Next.js Middleware Bypass CVE-2025-29927: Due Diligence Analysis](https://www.slcyber.io/research/doing-the-due-diligence-analysing-the-next-js-middleware-bypass-cve-2025-29927) - Searchlight Research Team
+14. [CVE-2025-0108: PAN-OS Auth Bypass via Nginx/Apache Path Confusion](https://www.slcyber.io/research/nginx-apache-path-confusion-to-auth-bypass-in-pan-os-cve-2025-0108) - Searchlight Research Team
+15. [Gaining access to Uber's user data through AMPScript evaluation](https://www.slcyber.io/research/gaining-access-to-ubers-user-data-through-ampscript-evaluation) - Searchlight Research Team
+16. [Citrix Bleed: Leaking Session Tokens with CVE-2023-4966](https://www.slcyber.io/research/citrix-bleed-leaking-session-tokens-with-cve-2023-4966) - Searchlight Research Team
+17. [Understanding CVE-2022-22972 (VMWare Workspace One Access Auth Bypass)](https://www.slcyber.io/research/understanding-cve-2022-22972-vmware-workspace-one-access-auth-bypass) - Searchlight Research Team
+18. [Preinstalled but Not Safe. OnePlus OEM App Session Takeover Vulnerability](https://blog.doyensec.com/2026/09/10/oneplus-session-takeover.html) - Szymon Drosdzol
+19. [SCIM Hunting - Beyond SSO](https://blog.doyensec.com/2025/05/08/scim-hunting.html) - Francesco Lacerenza
+20. [State divergence enables unauthorized access](https://blog.trailofbits.com/2026/08/25/state-divergence-enables-unauthorized-access/) - Trail of Bits
+21. [How MarkMonitor left >60,000 domains for the taking](https://ian.sh/markmonitor) - Ian Carroll
+22. [Security concerns with the e-Tugra certificate authority](https://ian.sh/etugra) - Ian Carroll
+23. [Disclosing YouTube Creator Emails for a $20k Bounty](https://brutecat.com/articles/youtube-creator-emails/) - [brutecat](https://twitter.com/brutecat)
+24. [Leaking the email of any YouTube user for $10,000](https://brutecat.com/articles/leaking-youtube-emails/) - [brutecat](https://twitter.com/brutecat)
+25. [Decoding Google: Converting a Black Box to a White Box](https://brutecat.com/articles/decoding-google/) - [brutecat](https://twitter.com/brutecat)
+26. [Marking Your Own Homework (Check Point Remote Access VPN IKEv1 Authentication Bypass CVE-2026-50751)](https://labs.watchtowr.com/marking-your-own-homework-check-point-remote-access-vpn-ikev1-authentication-bypass-cve-2026-50751/) - McCaulay Hudson
+27. [The Internet Is Falling Down, Falling Down, Falling Down (cPanel & WHM Authentication Bypass CVE-2026-41940)](https://labs.watchtowr.com/the-internet-is-falling-down-falling-down-falling-down-cpanel-whm-authentication-bypass-cve-2026-41940/) - Sina Kheirkhah (@SinSinology)
 
 ###### SQL Injection - SQLi
 
@@ -154,6 +199,9 @@ The full list of blogs, writeups and POCs, grouped by category. Use the table of
 7. [plORMbing your Django ORM](https://www.elttam.com/blog/plormbing-your-django-orm/) - Alex Brown
 8. [ORM Leaking More Than You Joined For](https://www.elttam.com/blog/leaking-more-than-you-joined-for/) - Alex Brown
 9. [Pre-Auth SQL Injection to RCE - Fortinet FortiWeb Fabric Connector (CVE-2025-25257)](https://labs.watchtowr.com/pre-auth-sql-injection-to-rce-fortinet-fortiweb-fabric-connector-cve-2025-25257/) - watchTowr Labs
+10. [plORMbing your Prisma ORM with Time-based Attacks](https://www.elttam.com/blog/plorming-your-primsa-orm) - Alex Brown
+11. [Drupal Core Anonymous SQL Injection: CVE-2026-9082](https://www.slcyber.io/research/keys-to-the-kingdom-anonymous-sql-injection-in-drupal-core-cve-2026-9082) - Searchlight Research Team
+12. [Pre-Auth SQL Injection in Halo ITSM](https://www.slcyber.io/research/loose-types-sink-ships-pre-authentication-sql-injection-in-halo-itsm) - Searchlight Research Team
 
 ###### Insecure Direct Object Reference - IDOR
 
@@ -162,6 +210,11 @@ The full list of blogs, writeups and POCs, grouped by category. Use the table of
 3. [How I hacked 62.5 million Zomato Users](http://www.anandpraka.sh/2015/06/how-i-hacked-zomatocom-to-see-data-of.html) - [Anand Prakash](https://twitter.com/sehacure)
 4. [Would you like an IDOR with that? Leaking 64 million McDonald's job applications](https://ian.sh/mcdonalds) - Ian Carroll
 5. [Web Hackers vs. The Auto Industry: Critical Vulnerabilities in Ferrari, BMW, Rolls Royce, Porsche, and More](https://samcurry.net/web-hackers-vs-the-auto-industry) - [Sam Curry](https://twitter.com/samwcyo)
+6. [IDOR: Account Deletion via Session Misbinding (Mozilla, HackerOne #3154983)](https://hackerone.com/reports/3154983) - z3phyrus
+7. [IDOR when editing email leads to Account Takeover on Atavist (HackerOne #950881)](https://hackerone.com/reports/950881) - bugra
+8. [IDOR Leads To Account Takeover Without User Interaction (MTN Group, HackerOne #1272478)](https://hackerone.com/reports/1272478) - theranger
+9. [Deleting any member of any organization remotely via IDOR (Veris, HackerOne #120115)](https://hackerone.com/reports/120115) - itly
+10. [IDOR on DELETE /comments/ (RGhost, HackerOne #861849)](https://hackerone.com/reports/861849) - HackerOne
 
 ###### Code Execution
 
@@ -193,6 +246,42 @@ The full list of blogs, writeups and POCs, grouped by category. Use the table of
 26. [Progress ShareFile Pre-Auth RCE Chain (CVE-2026-2699 & CVE-2026-2701)](https://labs.watchtowr.com/youre-not-supposed-to-sharefile-with-everyone-progress-sharefile-pre-auth-rce-chain-cve-2026-2699-cve-2026-2701/) - watchTowr Labs
 27. [Attackers With Decompilers Strike Again - SmarterTools SmarterMail Auth Bypass (WT-2026-0001)](https://labs.watchtowr.com/attackers-with-decompilers-strike-again-smartertools-smartermail-wt-2026-0001-auth-bypass/) - [Piotr Bazydło](https://twitter.com/chudyPB)
 28. [Citrix NetScaler Pre-Auth RCE (CVE-2026-8452)](https://labs.watchtowr.com/youre-back-in-the-room-citrix-netscaler-pre-auth-rce-cve-2026-8452/) - watchTowr Labs
+29. [The Art of PHP — My CTF Journey and Untold Stories!](https://blog.orange.tw/posts/2025-08-the-art-of-php-en/) - [Orange Tsai](https://twitter.com/orange_8361)
+30. [CVE-2024-4577 - Yet Another PHP RCE: Make PHP-CGI Argument Injection Great Again!](https://blog.orange.tw/posts/2024-06-cve-2024-4577-yet-another-php-rce/) - [Orange Tsai](https://twitter.com/orange_8361)
+31. [A New Attack Surface on MS Exchange Part 4 - ProxyRelay!](https://blog.orange.tw/posts/2022-10-proxyrelay-a-new-attack-surface-on-ms-exchange-part-4/) - [Orange Tsai](https://twitter.com/orange_8361)
+32. [A New Attack Surface on MS Exchange Part 2 - ProxyOracle!](https://blog.orange.tw/posts/2021-08-proxyoracle-a-new-attack-surface-on-ms-exchange-part-2/) - [Orange Tsai](https://twitter.com/orange_8361)
+33. [A Journey Combining Web Hacking and Binary Exploitation in Real World!](https://blog.orange.tw/posts/2021-02-a-journey-combining-web-and-binary-exploitation/) - [Orange Tsai](https://twitter.com/orange_8361)
+34. [How I Hacked Facebook Again! Unauthenticated RCE on MobileIron MDM](https://blog.orange.tw/posts/2020-09-how-i-hacked-facebook-again-mobileiron-mdm-rce/) - [Orange Tsai](https://twitter.com/orange_8361)
+35. [Attacking SSL VPN - Part 3: The Golden Pulse Secure SSL VPN RCE Chain, with Twitter as Case Study!](https://blog.orange.tw/posts/2019-09-attacking-ssl-vpn-part-3-golden-pulse-secure-rce-chain/) - [Orange Tsai](https://twitter.com/orange_8361)
+36. [Attacking SSL VPN - Part 2: Breaking the Fortigate SSL VPN](https://blog.orange.tw/posts/2019-08-attacking-ssl-vpn-part-2-breaking-the-fortigate-ssl-vpn/) - [Orange Tsai](https://twitter.com/orange_8361)
+37. [wp2shell: Pre Authentication RCE in WordPress Core](https://www.slcyber.io/research/wp2shell-pre-authentication-rce-in-wordpress-core) - Searchlight Research Team
+38. [Breaking Bitbucket: Pre Auth Remote Command Execution (CVE-2022-36804)](https://www.slcyber.io/research/breaking-bitbucket-pre-auth-remote-command-execution-cve-2022-36804) - Searchlight Research Team
+39. [Chaining our way to Pre-Auth RCE in Metabase (CVE-2023-38646)](https://www.slcyber.io/research/chaining-our-way-to-pre-auth-rce-in-metabase-cve-2023-38646) - Searchlight Research Team
+40. [Smashing the ServiceNow Sandbox – Pre Authentication RCE](https://www.slcyber.io/research/smashing-the-servicenow-sandbox-pre-authentication-rce) - Searchlight Research Team
+41. [Two Bytes is Plenty: FortiGate RCE with CVE-2024-21762](https://www.slcyber.io/research/two-bytes-is-plenty-fortigate-rce-with-cve-2024-21762) - Searchlight Research Team
+42. [MOVEit Transfer RCE Part Two (CVE-2023-34362)](https://www.slcyber.io/research/moveit-transfer-rce-part-two-cve-2023-34362) - Searchlight Research Team
+43. [Encrypted Doesn't Mean Authenticated: ShareFile RCE (CVE-2023-24489)](https://www.slcyber.io/research/encrypted-doesnt-mean-authenticated-sharefile-rce-cve-2023-24489) - Searchlight Research Team
+44. [Magento PolyShell: Unauthenticated File Upload to RCE (APSB25-94)](https://www.slcyber.io/research/magento-polyshell-unauthenticated-file-upload-to-rce-in-magento-apsb25-94) - Searchlight Research Team
+45. [Magento RCE via Nested Deserialization: CVE-2025-54236](https://www.slcyber.io/research/why-nested-deserialization-is-still-harmful-magento-rce-cve-2025-54236) - Searchlight Research Team
+46. [Out of Bounds, Out of Sandbox: RCE in Go JavaScript Engine](https://www.slcyber.io/research/out-of-bounds-out-of-sandbox-rce-goja) - Searchlight Research Team
+47. [How an obscure PHP footgun led to RCE in Craft CMS](https://www.slcyber.io/research/how-an-obscure-php-footgun-led-to-rce-in-craft-cms) - Searchlight Research Team
+48. [New Method to Leverage Unsafe Reflection and Deserialisation to RCE on Rails](https://www.elttam.com/blog/rails-sqlite-gadget-rce) - Alex Brown
+49. [Ruby 4.0 Universal RCE Deserialization Gadget Chain](https://www.elttam.com/blog/ruby-4-0-universal-rce-deserialization-gadget-chain) - Luke Jahnke
+50. [ATT&CKing TACACS+ to Pwn Your Network via a Pre-Auth RCE](https://www.elttam.com/blog/att-cking-tacacs-to-pwn-your-network-via-a-pre-auth-rce) - Matt Jones
+51. [Cruising for Shells in Flowise](https://www.elttam.com/blog/cruising-for-shells-in-flowise) - Alex Brown
+52. [Do Secure-By-Design Pledges Come With Stickers? - Ivanti Connect Secure RCE (CVE-2025-0282)](https://labs.watchtowr.com/do-secure-by-design-pledges-come-with-stickers-ivanti-connect-secure-rce-cve-2025-0282/) - Sina Kheirkhah (@SinSinology)
+53. [Pots and Pans, AKA an SSLVPN - Palo Alto PAN-OS CVE-2024-0012 and CVE-2024-9474](https://labs.watchtowr.com/pots-and-pans-aka-an-sslvpn-palo-alto-pan-os-cve-2024-0012-and-cve-2024-9474/) - Sonny
+54. [Hop-Skip-FortiJump-FortiJump-Higher - Fortinet FortiManager CVE-2024-47575](https://labs.watchtowr.com/hop-skip-fortijump-fortijumphigher-cve-2024-23113-cve-2024-47575/) - Sina Kheirkhah (@SinSinology)
+55. [CVE-2023-36844 And Friends: RCE In Juniper Devices](https://labs.watchtowr.com/cve-2023-36844-and-friends-rce-in-juniper-firewalls/) - Sonny
+56. [Someone Knows Bash Far Too Well, And We Love It (Ivanti EPMM Pre-Auth RCEs CVE-2026-1281 & CVE-2026-1340)](https://labs.watchtowr.com/someone-knows-bash-far-too-well-and-we-love-it-ivanti-epmm-pre-auth-rces-cve-2026-1281-cve-2026-1340/) - Piotr Bazydlo (@chudyPB)
+57. [A 32-Year-Old Bug Walks Into A Telnet Server (GNU inetutils Telnetd CVE-2026-32746 Pre-Auth RCE)](https://labs.watchtowr.com/a-32-year-old-bug-walks-into-a-telnet-server-gnu-inetutils-telnetd-cve-2026-32746/) - McCaulay Hudson
+58. [Is This A Joke? In The Auth Header? (F5 BIG-IP UnAuth Heap-Overflow to RCE CVE-2026-94127)](https://labs.watchtowr.com/is-this-a-joke-in-the-auth-header-f5-big-ip-unauth-heap-overflow-to-rce-cve-2026-94127/) - Sina Kheirkhah (@SinSinology)
+59. [Barracuda Networks is your new best friend (Barracuda Email Security Gateway Pre-Auth Remote Root RCE CVE-2026-116606 / CVE-2026-111560)](https://labs.watchtowr.com/barracuda-networks-is-your-new-best-friend-barracuda-email-security-gateway-pre-auth-remote-root-rce-cve-2026-116606-cve-2026-111560/) - Sina Kheirkhah (@SinSinology)
+60. [Caught in the Octopus Trap: Unauthenticated RCE in Argo CD with CodeQL](https://www.synacktiv.com/publications/caught-in-the-octopus-trap-unauthenticated-rce-in-argo-cd-with-codeql.html) - Synacktiv
+61. [LinkPi ENC1: You're live... as root](https://blog.quarkslab.com/linkpi-enc1-youre-live-as-root.html) - Mathieu Farrell
+62. [Cato VPN Client: Split-Tunnel and Privilege Escalation (CVE-2026-10739)](https://blog.quarkslab.com/cato-vpn-client-split-tunnel-and-privilege-escalation-cve-2026-10739.html) - Lucas Laise
+63. [MyReport Updater: From gRPC to SYSTEM](https://blog.quarkslab.com/myreport-updater-from-grpc-to-system.html) - Lucas Laise
+64. [Escaping the Lean web editor's sandbox](https://blog.trailofbits.com/2026/12/22/escaping-the-lean-web-editors-sandbox/) - Trail of Bits
 
 ###### Reverse Engineering
 
@@ -205,6 +294,15 @@ The full list of blogs, writeups and POCs, grouped by category. Use the table of
 7. [Breaking the Seal: Static Deobfuscation of JSCeal's Compiled V8 Bytecode](https://research.checkpoint.com/2026/breaking-the-seal-static-deobfuscation-of-jsceals-compiled-v8-bytecode/) - [hasherezade](https://twitter.com/hasherezade)
 8. [Leveraging Generative AI to Reverse Engineer XLoader](https://research.checkpoint.com/2025/generative-ai-for-reverse-engineering/) - Check Point Research
 9. [A journey in reversing UEFI Lenovo Passwords Management](https://www.synacktiv.com/publications/a-journey-in-reversing-uefi-lenovo-passwords-management) - Synacktiv
+10. [Godzilla Vs. Kong Vs ... Ghidra? - Ghidra Scripting, PCode Emulation, and Password Cracking](https://wrongbaud.github.io/posts/kong-vs-ghidra/) - [wrongbaud](https://twitter.com/wrongbaud)
+11. [A first look at Ghidra's Debugger - Game Boy Advance Edition](https://wrongbaud.github.io/posts/ghidra-debugger/) - [wrongbaud](https://twitter.com/wrongbaud)
+12. [Writing a GHIDRA Loader: STM32 Edition.](https://wrongbaud.github.io/posts/writing-a-ghidra-loader/) - [wrongbaud](https://twitter.com/wrongbaud)
+13. [Ninjadiff - open source binary hashing](https://riverloopsecurity.com/blog/2021/02/binary-diffing/) - Rylan O&#39;Connell
+14. [Intercepting OkHttp at Runtime With Frida - A Practical Guide](https://blog.doyensec.com/2026/01/22/frida-instrumentation.html) - Szymon Drosdzol
+15. [Diving into ADB protocol internals (1/2)](https://www.synacktiv.com/publications/diving-into-adb-protocol-internals-12.html) - Synacktiv
+16. [iOS 18.4 - dlsym considered harmful](https://www.synacktiv.com/publications/ios-184-dlsym-considered-harmful.html) - Synacktiv
+17. [E-ink maiden: Bring your reader to the reverser](https://www.synacktiv.com/publications/e-ink-maiden-bring-your-reader-to-the-reverser.html) - Synacktiv
+18. ["No grave but the SIP": Reversing a VoIP phone firmware](https://www.synacktiv.com/publications/no-grave-but-the-sip-reversing-a-voip-phone-firmware.html) - Synacktiv
 
 ###### DNS Related
 
@@ -213,6 +311,8 @@ The full list of blogs, writeups and POCs, grouped by category. Use the table of
 3. [Domain Fronting Via Cloudfront Alternate Domains](https://www.mdsec.co.uk/2017/02/domain-fronting-via-cloudfront-alternate-domains/) `broken link` - [Vincent Yiu](https://twitter.com/vysecurity)
 4. [We Spent $20 To Achieve RCE And Accidentally Became The Admins Of .MOBI](https://labs.watchtowr.com/we-spent-20-to-achieve-rce-and-accidentally-became-the-admins-of-mobi/) - Benjamin Harris & Aliz Hammond
 5. [can I speak to your manager? hacking root EPP servers to take control of zones](https://hackcompute.com/hacking-epp-servers/) - Sam Curry, Brett Buerhaus, Rhys Elsmore & Shubham Shah
+6. [Walled Off: Handling DNS Poisoning At Scale](https://labs.watchtowr.com/walled-off-handling-dns-poisoning-at-scale/) - Weiming Theh
+7. [Insecurity through Censorship: Vulnerabilities Caused by The Great Firewall](https://www.slcyber.io/research/insecurity-through-censorship-vulnerabilities-caused-by-the-great-firewall) - Searchlight Research Team
 
 ###### Brute-force
 
@@ -220,6 +320,10 @@ The full list of blogs, writeups and POCs, grouped by category. Use the table of
 2. [How I Could Have Hacked Any Instagram Account](https://thezerohack.com/hack-any-instagram) - [Laxman Muthiyah](https://twitter.com/laxmanmuthiyah)
 3. [How I Might Have Hacked Any Microsoft Account](https://thezerohack.com/how-i-might-have-hacked-any-microsoft-account) - [Laxman Muthiyah](https://twitter.com/laxmanmuthiyah)
 4. [Leaking the phone number of any Google user](https://brutecat.com/articles/leaking-google-phones) - [brutecat](https://twitter.com/brutecat)
+5. [No rate-limit in Two-Factor Authentication leads to bypass using bruteforce (Algolia, HackerOne #128777)](https://hackerone.com/reports/128777) - bugs3ra
+6. [Rate-limit bypass (HackerOne #165727)](https://hackerone.com/reports/165727) - imnarendrabhati
+7. [Bypass two-factor authentication (Slack, HackerOne #121696)](https://hackerone.com/reports/121696) - kamikaze
+8. [Rate limit function bypass (Courier, HackerOne #1067533)](https://hackerone.com/reports/1067533) - basant0x01
 
 ###### Subdomain Takeover
 
@@ -234,6 +338,9 @@ The full list of blogs, writeups and POCs, grouped by category. Use the table of
 9. [Subdomain Takeover: Going for High Impact](https://0xpatrik.com/subdomain-takeover-impact/) - [Patrik Hudak](https://twitter.com/0xpatrik)
 10. [Taking over Azure DevOps Accounts with 1 Click](https://www.slcyber.io/research/taking-over-azure-devops-accounts-with-1-click) - Searchlight Research Team
 11. [Subdomain takeover via dangling DNS (HackerOne #2106886)](https://hackerone.com/reports/2106886) - skoll101
+12. [Subdomain takeover at info.hacker.one (HackerOne #202767)](https://hackerone.com/reports/202767) - ak1t4
+13. [Subdomain Takeover via Dangling NS records on Amazon Route 53 (HackerOne #746000)](https://hackerone.com/reports/746000) - todayisnew
+14. [Subdomain Takeover - Zomato (HackerOne #113869)](https://hackerone.com/reports/113869) - kiraak-boy
 
 ###### Open URL Redirection
 
@@ -245,6 +352,9 @@ The full list of blogs, writeups and POCs, grouped by category. Use the table of
 6. [XSS-Leak: Leaking Cross-Origin Redirects](https://blog.babelo.xyz/posts/cross-site-subdomain-leak/) - Salvatore Abello
 7. [Open Redirect Leads to Account Takeover (HackerOne #905607)](https://hackerone.com/reports/905607) - abdilahrf_
 8. [Stealing Users OAuth Tokens through redirect_uri parameter (HackerOne #665651)](https://hackerone.com/reports/665651) - manshum12
+9. [Open redirection in OAuth (Shopify, HackerOne #55525)](https://hackerone.com/reports/55525) - coolboss
+10. [Open Redirect in Logout & Login (Expedia Group, HackerOne #1788006)](https://hackerone.com/reports/1788006) - qualw1n
+11. [Open Redirect (Affirm, HackerOne #1213580)](https://hackerone.com/reports/1213580) - 0xpugal
 
 ###### XML Attacks
 
@@ -256,6 +366,8 @@ The full list of blogs, writeups and POCs, grouped by category. Use the table of
 6. [SAML roulette: the hacker always wins](https://portswigger.net/research/saml-roulette-the-hacker-always-wins) - [Gareth Heyes](https://twitter.com/garethheyes)
 7. [The Fragile Lock: Novel Bypasses For SAML Authentication](https://portswigger.net/research/the-fragile-lock) - Zakhar Fedotkin
 8. [GitHub Enterprise SAML Authentication Bypass (CVE-2024-4985 / CVE-2024-9487)](https://projectdiscovery.io/blog/github-enterprise-saml-authentication-bypass) - ProjectDiscovery
+9. [Why nested deserialization is harmful: Magento XXE (CVE-2024-34102)](https://www.slcyber.io/research/why-nested-deserialization-is-harmful-magento-xxe-cve-2024-34102) - Searchlight Research Team
+10. [SAML: A fractal of bad design](https://blog.trailofbits.com/2026/09/21/saml-a-fractal-of-bad-design/) - Trail of Bits
 
 ###### HTTP Request Smuggling Desync Attack
 
@@ -266,6 +378,11 @@ The full list of blogs, writeups and POCs, grouped by category. Use the table of
 5. [Funky chunks: abusing ambiguous chunk line terminators for request smuggling](https://w4ke.info/2025/06/18/funky-chunks.html) - [Jeppe Bonde Weikop](https://twitter.com/__w4ke)
 6. [HTTP/1.1 must die: the desync endgame](https://portswigger.net/research/http1-must-die) - [James Kettle](https://twitter.com/albinowax)
 7. [CRLF-Powered Desync Attacks: Beheading HTTP Streams](https://portswigger.net/research/crlf-powered-desync-attacks) - [Tom Stacey](https://twitter.com/t0xodile)
+8. [H2C Smuggling in the Wild](https://www.slcyber.io/research/h2c-smuggling-in-the-wild) - Searchlight Research Team
+9. [What damage can you do with response header injection?](https://portswigger.net/research/response-header-injection) - Gareth Heyes
+10. [Making HTTP header injection critical with one prompt](https://portswigger.net/research/making-http-header-injection-critical-with-one-prompt) - Tom Stacey
+11. [HTTP/3 in Burp Suite - it’s time to find a bigger wordlist](https://portswigger.net/research/http3-in-burp-suite) - Tom Stacey
+12. [HTTP Request Smuggling on labs.data.gov (HackerOne #726773)](https://hackerone.com/reports/726773) - puppykok
 
 ###### Research Papers
 
@@ -279,6 +396,14 @@ The full list of blogs, writeups and POCs, grouped by category. Use the table of
 8. [Rethinking the Security Threats of Stale DNS Glue Records](https://www.usenix.org/conference/usenixsecurity24/presentation/zhang-yunyi-rethinking) - Yunyi Zhang et al.
 9. [Stateful Least Privilege Authorization for the Cloud](https://www.usenix.org/conference/usenixsecurity24/presentation/cao-leo) - Leo Cao et al.
 10. [WEBRR: A Forensic System for Replaying and Investigating Web-Based Attacks in The Modern Web](https://www.usenix.org/conference/usenixsecurity24/presentation/allen) - Joey Allen et al.
+11. [The Silent Danger in HTTP: Identifying HTTP Desync Vulnerabilities with Gray-box Testing](https://www.usenix.org/conference/usenixsecurity25/presentation/mu) - Keran Mu et al.
+12. [NRDelegationAttack: Complexity DDoS attack on DNS Recursive Resolvers](https://www.usenix.org/conference/usenixsecurity23/presentation/afek) - Yehuda Afek et al.
+13. [DNS FLaRE: A Flush-Reload Attack on DNS Forwarders](https://www.usenix.org/conference/usenixsecurity25/presentation/moav) - Gilad Moav et al.
+14. [Transparent Attested DNS for Confidential Computing Services](https://www.usenix.org/conference/usenixsecurity25/presentation/delignat-lavaud) - Antoine Delignat-Lavaud et al.
+15. [Lost in the Mists of Time: Expirations in DNS Footprints of Mobile Apps](https://www.usenix.org/conference/usenixsecurity25/presentation/so) - Johnny So et al.
+16. [Greenhouse: Single-Service Rehosting of Linux-Based Firmware Binaries in User-Space Emulation](https://www.usenix.org/conference/usenixsecurity23/presentation/tay) - Hui Jun Tay et al.
+17. [Hoedur: Embedded Firmware Fuzzing using Multi-Stream Inputs](https://www.usenix.org/conference/usenixsecurity23/presentation/scharnowski) - Tobias Scharnowski et al.
+18. [Branch Privilege Injection: Compromising Spectre v2 Hardware Mitigations by Exploiting Branch Predictor Race Conditions](https://www.usenix.org/conference/usenixsecurity25/presentation/ruegge) - Sandro Rüegge et al.
 
 ###### Hardware
 
@@ -322,6 +447,33 @@ The full list of blogs, writeups and POCs, grouped by category. Use the table of
 38. [Write-Up: SPI Flash for Bug Bounty Hunters](https://www.bugcrowd.com/resources/levelup/writeup-spi-flash-for-bug-bounty-hunters/) - Bugcrowd
 39. [Firmware Security Testing Methodologies Compared](https://www.ioactive.com/firmware-security-testing-methodology/) - Andrew McDonnell
 40. [DroneSec EMFI Research (PDF)](https://www.ioactive.com/wp-content/uploads/2025/05/DroneSec-GGonzalez.pdf) - IOActive
+41. [Espressif ESP32: Secure Boot V1 Bypass](https://raelize.com/blog/espressif-esp32-secure-boot-v1-bypass/) - Raelize
+42. [Google Wifi Pro: Secure Boot Bypass (CVE-2024-22013)](https://raelize.com/blog/google-wifi-pro-secure-boot-bypass-cve-2024-22013/) - Raelize
+43. [setresuid(⚡): Glitching Google's TV Streamer from adb to root](https://raelize.com/blog/setresuid-glitching-google-tv-streamer-from-adb-to-root/) - Raelize
+44. [Google Wifi Pro: Glitching from Root to EL3](https://raelize.com/blog/google-wifi-pro-glitching-from-root-to-el3-part-3-arbitrary-code-exec/) - Raelize
+45. [AI-FI: Giving Claude Code Glitch Skills for Bypassing Secure Boot](https://raelize.com/blog/ai-fi-giving-claude-code-glitch-skills-for-bypassing-secure-boot/) - Raelize
+46. [Hardware Debugging for Reverse Engineers Part 1: SWD, OpenOCD and Xbox One Controllers](https://wrongbaud.github.io/posts/stm-xbox-jtag/) - [wrongbaud](https://twitter.com/wrongbaud)
+47. [BasicFUN Series Part 4: I2C Sniffing, EEPROM Extraction and Parallel Flash Extraction](https://wrongbaud.github.io/posts/Holiday-Teardown/) - [wrongbaud](https://twitter.com/wrongbaud)
+48. [BasicFUN Series Part 3: Dumping Parallel Flash via I2C I/O Expanders](https://wrongbaud.github.io/posts/MK-Teardown/) - [wrongbaud](https://twitter.com/wrongbaud)
+49. [Following the Instructions: Live ARM Tracing with the ETM, ITM, and TPIU](https://voidstarsec.com/blog/arm-tracing-etm-itm) - [wrongbaud](https://twitter.com/wrongbaud)
+50. [Brushing Up on Hardware Hacking Part 2 - SPI, UART, Pulseview, and Flashrom](https://voidstarsec.com/blog/brushing-up-part-2) - [wrongbaud](https://twitter.com/wrongbaud)
+51. [SCPI and Hardware Instrumentation for Reverse Engineers - Part 1](https://voidstarsec.com/blog/scpi-and-hardware-instrumentation-for-reverse-engineers-part-1) - [wrongbaud](https://twitter.com/wrongbaud)
+52. [How to Build a Hardware Hacking Lab - A Beginners Guide](https://voidstarsec.com/blog/how-to-build-a-hardware-hacking-lab-a-beginners-guide) - [wrongbaud](https://twitter.com/wrongbaud)
+53. [Hardware Hacking 101: Glitching into Privileged Shells](https://riverloopsecurity.com/blog/2020/10/hw-101-glitching/) - Cristian Vences
+54. [Hardware Hacking 101: Identifying and Verifying JTAG on a Device](https://riverloopsecurity.com/blog/2021/05/hw-101-jtag-part2/) - Sue Mohieldin
+55. [Hardware Hacking 101: Communicating with JTAG via OpenOCD](https://riverloopsecurity.com/blog/2021/07/hw-101-jtag-part3/) - Sue Mohieldin
+56. [Repairing a Broken Huawei NAND Dump and Single-Bit Errors](https://riverloopsecurity.com/blog/2021/07/nand-dump-repair/) - Kareem ElFaramawi
+57. [Adding Chip Support to Flashrom](https://riverloopsecurity.com/blog/2021/07/flashrom/) - Kevin Strotz
+58. [IEEE PAINE 2020: Decoding & Defending the Trusted Platform Module Against Malicious Hardware Implants](https://riverloopsecurity.com/blog/2021/01/ieee-paine-tpm-lpc-bus-implant/) - River Loop Security
+59. [Gaining console access to the WAG54G home router](https://www.elttam.com/blog/gaining-console-access-to-the-wag54g-home-router) - Daniel Hodson
+60. [Vuln research on the WAG54G home router](https://www.elttam.com/blog/vuln-research-on-the-wag54g-home-router) - Daniel Hodson
+61. [Intro to SDR and RF Signal Analysis](https://www.elttam.com/blog/intro-sdr-and-rf-analysis) - Mykel Pritchard
+62. [Exploring the STSAFE-A110](https://www.elttam.com/blog/stsafe-a110) - Zoltan Madarassy
+63. [Glucose in the Air: Breaking CGMs Over Bluetooth](https://blog.doyensec.com/2026/12/14/breaking-cgms-over-bluetooth.html) - Mohamed Ouad
+64. [Analysis of a proprietary mesh network protocol](https://blog.quarkslab.com/analysis-of-a-proprietary-mesh-network-protocol.html) - Benoît Baguelin
+65. [Practical DMA attack on Windows 10](https://www.synacktiv.com/publications/practical-dma-attack-on-windows-10.html) - Synacktiv
+66. [Paint it blue: Attacking the bluetooth stack](https://www.synacktiv.com/publications/paint-it-blue-attacking-the-bluetooth-stack.html) - Synacktiv
+67. [From cheap IoT toy to your smartphone: Getting RCE by leveraging a](https://www.synacktiv.com/publications/from-cheap-iot-toy-to-your-smartphone-getting-rce-by-leveraging-a-companion-app.html) - Synacktiv
 
 ###### Miscellaneous
 
@@ -353,6 +505,34 @@ The full list of blogs, writeups and POCs, grouped by category. Use the table of
 26. [Silently Using Facebook XMPP](https://blog.dr4cun0.com/blog/silently-using-facebook-xmpp/) - [Dhaval](https://twitter.com/17haval)
 27. [Common OAuth Vulnerabilities](https://blog.doyensec.com/2025/01/30/oauth-common-vulnerabilities.html) - Jose Catalan & Szymon Drosdzol
 28. [Building a Secure Electron Auto-Updater](https://blog.doyensec.com/2026/02/16/electron-safe-updater.html) - Michael Pastor
+29. [DOS via cache poisoning on Mozilla](https://zhero-web-sec.github.io/dos-via-cache-poisoning/) - [Rachid Allam](https://twitter.com/zhero___)
+30. [Next.js and cache poisoning: a quest for the black hole](https://zhero-web-sec.github.io/research-and-things/nextjs-and-cache-poisoning-a-quest-for-the-black-hole) - [Rachid Allam](https://twitter.com/zhero___)
+31. [Next.js and the corrupt middleware: the authorizing artifact](https://zhero-web-sec.github.io/research-and-things/nextjs-and-the-corrupt-middleware) - [Rachid Allam](https://twitter.com/zhero___)
+32. [React Router and the Remix’ed path](https://zhero-web-sec.github.io/research-and-things/react-router-and-the-remixed-path) - [Rachid Allam](https://twitter.com/zhero___)
+33. [React-Router : Pre-render data spoofing + CPDoS (no research paper)](https://zhero-web-sec.github.io/research-and-things/pre-render-data-spoofing-and-cpdos-on-react-router) - [Rachid Allam](https://twitter.com/zhero___)
+34. [One trigram at a time: XSLeak via Universal CSS Injection and DoS in Opera (GX)](https://zhero-web-sec.github.io/research-and-things/one-trigram-at-a-time-xsleak-via-universal-css-injection-and-dos-in-opera-(gx)) - [Rachid Allam](https://twitter.com/zhero___)
+35. [Let's Dance in the Cache - Destabilizing Hash Table on Microsoft IIS!](https://blog.orange.tw/posts/2022-08-lets-dance-in-the-cache-destabilizing-hash-table-on-microsoft-iis/) - [Orange Tsai](https://twitter.com/orange_8361)
+36. [Class Pollution in Ruby: A Deep Dive into Exploiting Recursive Merges](https://blog.doyensec.com/2024/10/02/class-pollution-ruby.html) - Raúl Miján
+37. [Unveiling the Prototype Pollution Gadgets Finder](https://blog.doyensec.com/2024/02/17/server-side-prototype-pollution-Gadgets-scanner.html) - Raúl Miján
+38. [The MCP AuthN/Z Nightmare](https://blog.doyensec.com/2026/03/05/mcp-nightmare.html) - Francesco Lacerenza
+39. [One Tap Too Far: Using Shortcuts to Bypass Chrome for iOS Call Prompts](https://blog.doyensec.com/2026/09/24/chrome-ios-policy-bypass.html) - Leonardo Giovannini
+40. [Exploiting GraphQL](https://www.slcyber.io/research/exploiting-graphql) - Searchlight Research Team
+41. [Exploiting Static Site Generators: When Static Is Not Actually Static](https://www.slcyber.io/research/exploiting-static-site-generators-when-static-is-not-actually-static) - Searchlight Research Team
+42. [Cloudflare Pages, part 1: The fellowship of the secret](https://www.slcyber.io/research/cloudflare-pages-part-1-the-fellowship-of-the-secret) - Searchlight Research Team
+43. [Contextual Content Discovery: You've forgotten about the API endpoints](https://www.slcyber.io/research/contextual-content-discovery-youve-forgotten-about-the-api-endpoints) - Searchlight Research Team
+44. [How practical is 100k requests per second? Introducing h3fuzz](https://www.slcyber.io/research/how-practical-is-100k-requests-per-second-introducing-h3fuzz) - Searchlight Research Team
+45. [GitHub Actions exploitation: Dependabot](https://www.synacktiv.com/publications/github-actions-exploitation-dependabot.html) - Synacktiv
+46. [Attacks on GCM with Repeated Nonces](https://www.elttam.com/blog/key-recovery-attacks-on-gcm) - Sebastien Macke
+47. [Cracking the Odd Case of Randomness in Java](https://www.elttam.com/blog/cracking-randomness-in-java) - joseph
+48. [Package managers have an integrity problem](https://blog.trailofbits.com/2026/10/14/package-managers-have-an-integrity-problem/) - Trail of Bits
+49. [Don't let TEEs break your MPC](https://blog.trailofbits.com/2026/09/25/dont-let-tees-break-your-mpc/) - Trail of Bits
+50. [Racing past HTTPS-First](https://portswigger.net/research/racing-past-https-first) - Gareth Heyes
+51. [Pwned as intended: weaponizing documentation at scale](https://portswigger.net/research/pwned-as-intended) - Zakhar Fedotkin
+52. [Introducing CookieMonster: a tool for breaking stateless authentication](https://ian.sh/cookiemonster) - Ian Carroll
+53. [Exploiting Redash instances with CVE-2021-41192](https://ian.sh/redash) - Ian Carroll
+54. [Exploiting outdated Apache Airflow instances in bug bounties](https://ian.sh/airflow) - Ian Carroll
+55. [Hacking Formula 1: Accessing Max Verstappen's passport and PII through FIA bugs](https://ian.sh/fia) - Ian Carroll
+56. [Backstage access: an unauthenticated SQL injection in Front Gate Tickets](https://ian.sh/frontgate) - Ian Carroll
 
 ###### Extras
 
@@ -364,6 +544,15 @@ The full list of blogs, writeups and POCs, grouped by category. Use the table of
 6. [XS-Leaks Wiki](https://xsleaks.dev/)
 7. [CSPT Resources](https://blog.doyensec.com/2025/03/27/cspt-resources.html) - Maxence Schmitt
 8. [CORS (cross-origin resource sharing) Tutorial & Examples](https://portswigger.net/web-security/cors) - PortSwigger
+9. [Root Cause Analyses | 0-days In-the-Wild](https://googleprojectzero.github.io/0days-in-the-wild/rca.html) - Google Project Zero
+10. [Introduction to Reverse Engineering with Ghidra: A Four Session Course](https://wrongbaud.github.io/posts/ghidra-training/) - [wrongbaud](https://twitter.com/wrongbaud)
+11. [Golang code review notes](https://www.elttam.com/blog/golang-codereview) - Zoltan Madarassy
+12. [Golang code review notes II](https://www.elttam.com/blog/golang-code-review-notes-ii) - Zoltan Madarassy
+13. [MbedTLS Security Audit](https://blog.quarkslab.com/mbedtls-security-audit.html) - Julio Loayza Meneses
+14. [Cross-Site Scripting (XSS) Cheat Sheet - 2026 Edition](https://portswigger.net/web-security/cross-site-scripting/cheat-sheet) - PortSwigger
+15. [What is CSRF (Cross-site request forgery)? Tutorial & Examples](https://portswigger.net/web-security/csrf) - PortSwigger
+16. [What is SSRF (Server-side request forgery)? Tutorial & Examples](https://portswigger.net/web-security/ssrf) - PortSwigger
+17. [What is SQL Injection? Tutorial & Examples](https://portswigger.net/web-security/sql-injection) - PortSwigger
 
 ###### Credits
 
