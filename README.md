@@ -286,7 +286,3 @@ The full list of blogs, writeups and POCs, grouped by category. Use the table of
 ###### Categories
 
 - [LtR101: Web Application Testing Methodologies](https://blog.zsec.uk/ltr101-methodologies/) - [Andy](https://twitter.com/ZephrFish)
-
-## Stargazers over time
-
-[![Stargazers over time](https://starchart.cc/dhaval17/awsome-security-write-ups-and-POCs.svg)](https://starchart.cc/dhaval17/awsome-security-write-ups-and-POCs)
