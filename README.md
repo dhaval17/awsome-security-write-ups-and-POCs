@@ -97,6 +97,8 @@ The detailed list of blogs, writeups and POCs is preserved below. It contains ma
 2. [Ok Google, Give Me All Your Internal DNS Information](https://www.rcesecurity.com/2017/03/ok-google-give-me-all-your-internal-dns-information/) - [Julien Ahrens](https://twitter.com/mrtuxracer)
 3. [How anyone could have used Uber to ride for free! ](http://www.anandpraka.sh/2017/03/how-anyone-could-have-used-uber-to-ride.html)
 
+4. [SSRF to GCP Metadata: Stealing a Service Account Token With gopher://](https://dark-moon.org/blog/ssrf-gcp-metadata-token-theft/)
+
 ###### Application/Business Logic
 
 1. [Facebook Simple Technical Bug worth 7500$](http://ashishpadelkar.com/index.php/2015/09/23/facebook-simple-technical-bug-worth-7500/) - [Ashish Padelkar](https://twitter.com/ashish_padelkar)
